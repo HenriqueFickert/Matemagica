@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: 4c45e89a2108ea84c93e74ad887fe24b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3536398191074466740
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_0"
+  - first:
+      213: -4208777167073623529
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_1"
+  - first:
+      213: -6593039436058564620
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_2"
+  - first:
+      213: 814101529894114342
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_3"
+  - first:
+      213: 5578317296478650496
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_4"
+  - first:
+      213: 5979436475432048941
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_5"
+  - first:
+      213: -6503210581066782562
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_6"
+  - first:
+      213: 8598045166788039113
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_7"
+  - first:
+      213: -6740085431031197849
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_8"
+  - first:
+      213: 539691952537176217
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_9"
+  - first:
+      213: -4545973650145907237
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_10"
+  - first:
+      213: -6787695951854791129
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_11"
+  - first:
+      213: 3699254629457407580
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_12"
+  - first:
+      213: -4105403727264696925
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_13"
+  - first:
+      213: -2342999670665265205
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_14"
+  - first:
+      213: 7239658280481491254
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_15"
+  - first:
+      213: 3867175174904630134
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_16"
+  - first:
+      213: 4044705547475377194
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_17"
+  - first:
+      213: 5883569654173480778
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_18"
+  - first:
+      213: -6037989607992863805
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_19"
+  - first:
+      213: 1388462099193490190
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_20"
+  - first:
+      213: -848947083559451455
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_21"
+  - first:
+      213: 6009922767502897852
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_22"
+  - first:
+      213: 955701396973033716
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_23"
+  - first:
+      213: 2819089914994834902
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_24"
+  - first:
+      213: 6910083719013730743
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_25"
+  - first:
+      213: -8636963410489787855
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_26"
+  - first:
+      213: -3405677830127754943
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_27"
+  - first:
+      213: -242399321214140458
+    second: "Po\xE7\xE3o_Normal_Vermelho_431x550_28"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1650
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c958898daee61841974fb7ffa7d7266
+      internalID: 3536398191074466740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_1"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 1650
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c8358875f58238459e5980afb2d47dd
+      internalID: -4208777167073623529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_2"
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 1650
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c14d4080b7aa0584b97cada7596f890e
+      internalID: -6593039436058564620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_3"
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 1650
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26a934929283ac6459c78fc3dcdbcb8e
+      internalID: 814101529894114342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_4"
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 1650
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d846dbee4ed69ec45a923581449c593c
+      internalID: 5578317296478650496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_5"
+      rect:
+        serializedVersion: 2
+        x: 2150
+        y: 1650
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 200ebbc4c12461e46ad8a2ffd009e983
+      internalID: 5979436475432048941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_6"
+      rect:
+        serializedVersion: 2
+        x: 2580
+        y: 1650
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 313644f13400fb146a0ccdd6a9b68c69
+      internalID: -6503210581066782562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_7"
+      rect:
+        serializedVersion: 2
+        x: 3010
+        y: 1650
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92173608f01fb604eb8d5fd43e85a704
+      internalID: 8598045166788039113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_8"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1100
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ae7bc7550e635d4f85d5d62ff0b915f
+      internalID: -6740085431031197849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_9"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 1100
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3061fd186594f6b4dbbb20d711f8dccd
+      internalID: 539691952537176217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_10"
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 1100
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c22b5dae29ca06b458088d08e48923a3
+      internalID: -4545973650145907237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_11"
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 1100
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61f820f7eb8e0be42980009b4544d200
+      internalID: -6787695951854791129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_12"
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 1100
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23a2fe0158eee4c489f813314852fd98
+      internalID: 3699254629457407580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_13"
+      rect:
+        serializedVersion: 2
+        x: 2150
+        y: 1100
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d50d7c8e0ec61724fb5bb4a3bca03c36
+      internalID: -4105403727264696925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_14"
+      rect:
+        serializedVersion: 2
+        x: 2580
+        y: 1100
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a373f0278393c64781c670baea286ce
+      internalID: -2342999670665265205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_15"
+      rect:
+        serializedVersion: 2
+        x: 3010
+        y: 1100
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acd2fe9c727720547ac84e7619d92977
+      internalID: 7239658280481491254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_16"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 550
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 834da139f32353a4fa4e0a499ee5a784
+      internalID: 3867175174904630134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_17"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 550
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa93fc4396bf6264a82b4c2a22634653
+      internalID: 4044705547475377194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_18"
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 550
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a7725a2f4e5bdd44917f1c82b5cddaa
+      internalID: 5883569654173480778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_19"
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 550
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e07477f2390e7024ea9e9dfc92c7b83e
+      internalID: -6037989607992863805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_20"
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 550
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97096eba82168a8419c501e1fe36b57d
+      internalID: 1388462099193490190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_21"
+      rect:
+        serializedVersion: 2
+        x: 2150
+        y: 550
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e95c48b92e65f7941832dc5ed1ea79b2
+      internalID: -848947083559451455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_22"
+      rect:
+        serializedVersion: 2
+        x: 2580
+        y: 550
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11e3eb7f3fc14f84b8171efa3aa137f2
+      internalID: 6009922767502897852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_23"
+      rect:
+        serializedVersion: 2
+        x: 3010
+        y: 550
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 250c75a97fc33984c82b78fd3a58b233
+      internalID: 955701396973033716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_24"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c67ed2c51bd0f264eb77db40940a3a2f
+      internalID: 2819089914994834902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_25"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 0
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27137e8d695a5fe43897a7f1fa1602e0
+      internalID: 6910083719013730743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_26"
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 0
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6eed16dd3fbee344ca6bdfe95c4804a8
+      internalID: -8636963410489787855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_27"
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 0
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9926da3aef3e4be44834bebfe27d6872
+      internalID: -3405677830127754943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Po\xE7\xE3o_Normal_Vermelho_431x550_28"
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 0
+        width: 430
+        height: 550
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d35e04063b5382f488ef38380c2438d6
+      internalID: -242399321214140458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_0": 3536398191074466740
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_1": -4208777167073623529
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_10": -4545973650145907237
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_11": -6787695951854791129
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_12": 3699254629457407580
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_13": -4105403727264696925
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_14": -2342999670665265205
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_15": 7239658280481491254
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_16": 3867175174904630134
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_17": 4044705547475377194
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_18": 5883569654173480778
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_19": -6037989607992863805
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_2": -6593039436058564620
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_20": 1388462099193490190
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_21": -848947083559451455
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_22": 6009922767502897852
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_23": 955701396973033716
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_24": 2819089914994834902
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_25": 6910083719013730743
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_26": -8636963410489787855
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_27": -3405677830127754943
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_28": -242399321214140458
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_3": 814101529894114342
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_4": 5578317296478650496
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_5": 5979436475432048941
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_6": -6503210581066782562
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_7": 8598045166788039113
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_8": -6740085431031197849
+      "Po\xE7\xE3o_Normal_Vermelho_431x550_9": 539691952537176217
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

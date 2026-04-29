@@ -1,0 +1,1157 @@
+fileFormatVersion: 2
+guid: 8f42ef3604666e4499c0ec4fd466a4ae
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4022834145926322107
+    second: "Mago_explos\xE3o_2_736x903_0"
+  - first:
+      213: 2475051627107381155
+    second: "Mago_explos\xE3o_2_736x903_1"
+  - first:
+      213: -6415343867892393637
+    second: "Mago_explos\xE3o_2_736x903_2"
+  - first:
+      213: -8155230277037039310
+    second: "Mago_explos\xE3o_2_736x903_3"
+  - first:
+      213: 3590632954554464644
+    second: "Mago_explos\xE3o_2_736x903_4"
+  - first:
+      213: 865229403033916845
+    second: "Mago_explos\xE3o_2_736x903_5"
+  - first:
+      213: 5472039367162815209
+    second: "Mago_explos\xE3o_2_736x903_6"
+  - first:
+      213: -254922520947594647
+    second: "Mago_explos\xE3o_2_736x903_7"
+  - first:
+      213: 9018076968576697841
+    second: "Mago_explos\xE3o_2_736x903_8"
+  - first:
+      213: 4578768889319177880
+    second: "Mago_explos\xE3o_2_736x903_9"
+  - first:
+      213: 4842151209744518445
+    second: "Mago_explos\xE3o_2_736x903_10"
+  - first:
+      213: -7199624688305117105
+    second: "Mago_explos\xE3o_2_736x903_11"
+  - first:
+      213: 383227723067861214
+    second: "Mago_explos\xE3o_2_736x903_12"
+  - first:
+      213: 4306905624820585265
+    second: "Mago_explos\xE3o_2_736x903_13"
+  - first:
+      213: 1921178875087290065
+    second: "Mago_explos\xE3o_2_736x903_14"
+  - first:
+      213: -364766050785327598
+    second: "Mago_explos\xE3o_2_736x903_15"
+  - first:
+      213: 2709975822911751492
+    second: "Mago_explos\xE3o_2_736x903_16"
+  - first:
+      213: 4644696427289982374
+    second: "Mago_explos\xE3o_2_736x903_17"
+  - first:
+      213: -1145759033422785753
+    second: "Mago_explos\xE3o_2_736x903_18"
+  - first:
+      213: 2009124337119308926
+    second: "Mago_explos\xE3o_2_736x903_19"
+  - first:
+      213: 1977979546472856861
+    second: "Mago_explos\xE3o_2_736x903_20"
+  - first:
+      213: 352360026888569392
+    second: "Mago_explos\xE3o_2_736x903_21"
+  - first:
+      213: 7430163723765300976
+    second: "Mago_explos\xE3o_2_736x903_22"
+  - first:
+      213: 8714581595144447606
+    second: "Mago_explos\xE3o_2_736x903_23"
+  - first:
+      213: 7007916983112927810
+    second: "Mago_explos\xE3o_2_736x903_24"
+  - first:
+      213: 6406460736316577588
+    second: "Mago_explos\xE3o_2_736x903_25"
+  - first:
+      213: 6929517568632060028
+    second: "Mago_explos\xE3o_2_736x903_26"
+  - first:
+      213: -4547737690963274372
+    second: "Mago_explos\xE3o_2_736x903_27"
+  - first:
+      213: 1976670581397159326
+    second: "Mago_explos\xE3o_2_736x903_28"
+  - first:
+      213: 2687737844584736787
+    second: "Mago_explos\xE3o_2_736x903_29"
+  - first:
+      213: -1880027441727154116
+    second: "Mago_explos\xE3o_2_736x903_30"
+  - first:
+      213: 6896407379130121865
+    second: "Mago_explos\xE3o_2_736x903_31"
+  - first:
+      213: 1206386049017481683
+    second: "Mago_explos\xE3o_2_736x903_32"
+  - first:
+      213: 6756570351934677995
+    second: "Mago_explos\xE3o_2_736x903_33"
+  - first:
+      213: 1446156257792295512
+    second: "Mago_explos\xE3o_2_736x903_34"
+  - first:
+      213: 7209741139122983995
+    second: "Mago_explos\xE3o_2_736x903_35"
+  - first:
+      213: -489030785616609411
+    second: "Mago_explos\xE3o_2_736x903_36"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Lumin
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4515
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72440e12bb6440f46a4be29d805ad3d6
+      internalID: -4022834145926322107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_1"
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 4515
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7ca6fa41de6b8848b850f3f5953ff7a
+      internalID: 2475051627107381155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_2"
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 4515
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38e172b9175282d4087c20a7d44a13ab
+      internalID: -6415343867892393637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_3"
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 4515
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a86470c0206bbdc4da78ef088966a0c9
+      internalID: -8155230277037039310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_4"
+      rect:
+        serializedVersion: 2
+        x: 2944
+        y: 4515
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f15d60a1b75d6ac4594062b2116ee89c
+      internalID: 3590632954554464644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_5"
+      rect:
+        serializedVersion: 2
+        x: 3680
+        y: 4515
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad8c306bb2f5f684b949e323fe944358
+      internalID: 865229403033916845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_6"
+      rect:
+        serializedVersion: 2
+        x: 4416
+        y: 4515
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0128c8b07eb63d64e92893cc9c7ba612
+      internalID: 5472039367162815209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_7"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3612
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e891d5d10ef15ad44a4107d2ba8066df
+      internalID: -254922520947594647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_8"
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 3612
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb23f29fb7516b44eac878fdbc13ed80
+      internalID: 9018076968576697841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_9"
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 3612
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7cdf5c07b686b545bf05a87b4a70766
+      internalID: 4578768889319177880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_10"
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 3612
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39c23bef4e85d1e4cbd0f27f84857975
+      internalID: 4842151209744518445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_11"
+      rect:
+        serializedVersion: 2
+        x: 2944
+        y: 3612
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e86e028be1390c2468bce1f9b1b1ea6f
+      internalID: -7199624688305117105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_12"
+      rect:
+        serializedVersion: 2
+        x: 3680
+        y: 3612
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cc8f0d9f858f0146920eb139fe2732b
+      internalID: 383227723067861214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_13"
+      rect:
+        serializedVersion: 2
+        x: 4416
+        y: 3612
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ef77b00c2de69942b2e95164dc5dc4f
+      internalID: 4306905624820585265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_14"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2709
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ef017183dd7c5d4c924e936667803dc
+      internalID: 1921178875087290065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_15"
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 2709
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 168b3a0b509e93a46aac5837aefb0baa
+      internalID: -364766050785327598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_16"
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 2709
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cac3105457241d469d492f1086c5cc7
+      internalID: 2709975822911751492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_17"
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 2709
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b7e428f8a075b44c844648f31b1bebe
+      internalID: 4644696427289982374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_18"
+      rect:
+        serializedVersion: 2
+        x: 2944
+        y: 2709
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f6b1181b86c4024fa6a2ee0f3abe633
+      internalID: -1145759033422785753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_19"
+      rect:
+        serializedVersion: 2
+        x: 3680
+        y: 2709
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39803b3d2326b884ab7dc6d7b3f03df4
+      internalID: 2009124337119308926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_20"
+      rect:
+        serializedVersion: 2
+        x: 4416
+        y: 2709
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 364e5ed7670b01145ac8e50e999a67bc
+      internalID: 1977979546472856861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_21"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1806
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74b94c1092e93474aa9b8cf9889a4e9c
+      internalID: 352360026888569392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_22"
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1806
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f94003c89dbac9488b112ee39d8bcc6
+      internalID: 7430163723765300976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_23"
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 1806
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c4aba40a8cc42447a606e26676421dc
+      internalID: 8714581595144447606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_24"
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 1806
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e230a63ffbcecc4ab3f42b67bbd8f70
+      internalID: 7007916983112927810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_25"
+      rect:
+        serializedVersion: 2
+        x: 2944
+        y: 1806
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a571f7ff1fb36584eb8ce513c41cc693
+      internalID: 6406460736316577588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_26"
+      rect:
+        serializedVersion: 2
+        x: 3680
+        y: 1806
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b61195767366eac468290df76bc3a410
+      internalID: 6929517568632060028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_27"
+      rect:
+        serializedVersion: 2
+        x: 4416
+        y: 1806
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57feee8df7d46054c9c8e05ca5bf9a8f
+      internalID: -4547737690963274372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_28"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 903
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70363ac800ecee341bb4083d1526eeb9
+      internalID: 1976670581397159326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_29"
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 903
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09777e2437a574742bb51da573fa3d51
+      internalID: 2687737844584736787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_30"
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 903
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2b77ecc777bc304ca47cb544303fef0
+      internalID: -1880027441727154116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_31"
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 903
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2c88ad2170331742b020b89c5205390
+      internalID: 6896407379130121865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_32"
+      rect:
+        serializedVersion: 2
+        x: 2944
+        y: 903
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a72196172d073c94882fb062c5373b5f
+      internalID: 1206386049017481683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_33"
+      rect:
+        serializedVersion: 2
+        x: 3680
+        y: 903
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b926200b099bf94aa3c3351b4b060c1
+      internalID: 6756570351934677995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_34"
+      rect:
+        serializedVersion: 2
+        x: 4416
+        y: 903
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 181ff3fae089ba744b120fdec741e4e4
+      internalID: 1446156257792295512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_35"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c034ca461dd86345aaa75a90bd7a83c
+      internalID: 7209741139122983995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mago_explos\xE3o_2_736x903_36"
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 0
+        width: 736
+        height: 903
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0eefda9bfe8c095408eaf8da7cad48d2
+      internalID: -489030785616609411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Mago_explos\xE3o_2_736x903_0": -4022834145926322107
+      "Mago_explos\xE3o_2_736x903_1": 2475051627107381155
+      "Mago_explos\xE3o_2_736x903_10": 4842151209744518445
+      "Mago_explos\xE3o_2_736x903_11": -7199624688305117105
+      "Mago_explos\xE3o_2_736x903_12": 383227723067861214
+      "Mago_explos\xE3o_2_736x903_13": 4306905624820585265
+      "Mago_explos\xE3o_2_736x903_14": 1921178875087290065
+      "Mago_explos\xE3o_2_736x903_15": -364766050785327598
+      "Mago_explos\xE3o_2_736x903_16": 2709975822911751492
+      "Mago_explos\xE3o_2_736x903_17": 4644696427289982374
+      "Mago_explos\xE3o_2_736x903_18": -1145759033422785753
+      "Mago_explos\xE3o_2_736x903_19": 2009124337119308926
+      "Mago_explos\xE3o_2_736x903_2": -6415343867892393637
+      "Mago_explos\xE3o_2_736x903_20": 1977979546472856861
+      "Mago_explos\xE3o_2_736x903_21": 352360026888569392
+      "Mago_explos\xE3o_2_736x903_22": 7430163723765300976
+      "Mago_explos\xE3o_2_736x903_23": 8714581595144447606
+      "Mago_explos\xE3o_2_736x903_24": 7007916983112927810
+      "Mago_explos\xE3o_2_736x903_25": 6406460736316577588
+      "Mago_explos\xE3o_2_736x903_26": 6929517568632060028
+      "Mago_explos\xE3o_2_736x903_27": -4547737690963274372
+      "Mago_explos\xE3o_2_736x903_28": 1976670581397159326
+      "Mago_explos\xE3o_2_736x903_29": 2687737844584736787
+      "Mago_explos\xE3o_2_736x903_3": -8155230277037039310
+      "Mago_explos\xE3o_2_736x903_30": -1880027441727154116
+      "Mago_explos\xE3o_2_736x903_31": 6896407379130121865
+      "Mago_explos\xE3o_2_736x903_32": 1206386049017481683
+      "Mago_explos\xE3o_2_736x903_33": 6756570351934677995
+      "Mago_explos\xE3o_2_736x903_34": 1446156257792295512
+      "Mago_explos\xE3o_2_736x903_35": 7209741139122983995
+      "Mago_explos\xE3o_2_736x903_36": -489030785616609411
+      "Mago_explos\xE3o_2_736x903_4": 3590632954554464644
+      "Mago_explos\xE3o_2_736x903_5": 865229403033916845
+      "Mago_explos\xE3o_2_736x903_6": 5472039367162815209
+      "Mago_explos\xE3o_2_736x903_7": -254922520947594647
+      "Mago_explos\xE3o_2_736x903_8": 9018076968576697841
+      "Mago_explos\xE3o_2_736x903_9": 4578768889319177880
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

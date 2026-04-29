@@ -1,0 +1,796 @@
+fileFormatVersion: 2
+guid: 22b62386022eb7a4a8375dbc5e6e0ab5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5909878287464583489
+    second: "BOT\xD5ES_CALDEIR\xC3O_0"
+  - first:
+      213: -6788119893484821802
+    second: "BOT\xD5ES_CALDEIR\xC3O_1"
+  - first:
+      213: -918687920550764743
+    second: "BOT\xD5ES_CALDEIR\xC3O_2"
+  - first:
+      213: 8258281209789869791
+    second: "BOT\xD5ES_CALDEIR\xC3O_3"
+  - first:
+      213: 859505765256811565
+    second: "BOT\xD5ES_CALDEIR\xC3O_4"
+  - first:
+      213: -4156801165435305189
+    second: "BOT\xD5ES_CALDEIR\xC3O_5"
+  - first:
+      213: 5953793575989766330
+    second: "BOT\xD5ES_CALDEIR\xC3O_6"
+  - first:
+      213: 287082282945741649
+    second: "BOT\xD5ES_CALDEIR\xC3O_7"
+  - first:
+      213: -5197669736857915124
+    second: "BOT\xD5ES_CALDEIR\xC3O_8"
+  - first:
+      213: -8972290150315696473
+    second: "BOT\xD5ES_CALDEIR\xC3O_9"
+  - first:
+      213: 2970746398339721528
+    second: "BOT\xD5ES_CALDEIR\xC3O_10"
+  - first:
+      213: -3846935317519785125
+    second: "BOT\xD5ES_CALDEIR\xC3O_11"
+  - first:
+      213: 3201259301016913723
+    second: "BOT\xD5ES_CALDEIR\xC3O_12"
+  - first:
+      213: -2036698802733172924
+    second: "BOT\xD5ES_CALDEIR\xC3O_13"
+  - first:
+      213: 924853956863298451
+    second: "BOT\xD5ES_CALDEIR\xC3O_14"
+  - first:
+      213: 4621495856771078023
+    second: "BOT\xD5ES_CALDEIR\xC3O_15"
+  - first:
+      213: 2182373629324752328
+    second: "BOT\xD5ES_CALDEIR\xC3O_16"
+  - first:
+      213: 4600262668564663723
+    second: "BOT\xD5ES_CALDEIR\xC3O_17"
+  - first:
+      213: 921475127546883165
+    second: "BOT\xD5ES_CALDEIR\xC3O_18"
+  - first:
+      213: 7182975808179075695
+    second: "BOT\xD5ES_CALDEIR\xC3O_19"
+  - first:
+      213: -2670869614394314840
+    second: "BOT\xD5ES_CALDEIR\xC3O_20"
+  - first:
+      213: 6883585942934642937
+    second: "BOT\xD5ES_CALDEIR\xC3O_21"
+  - first:
+      213: 5094970692784126285
+    second: "BOT\xD5ES_CALDEIR\xC3O_22"
+  - first:
+      213: -8202022290393707063
+    second: "BOT\xD5ES_CALDEIR\xC3O_23"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Lumin
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_0"
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 1518
+        width: 496
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2af09130edf280840a41cfe6bf93013a
+      internalID: 5909878287464583489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_1"
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 1522
+        width: 160
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6e3b64b942f5f94184bcac6b3999f5c
+      internalID: -6788119893484821802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_2"
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 1522
+        width: 160
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bca6fff88224a74696fc001e2a01f73
+      internalID: -918687920550764743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_3"
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 1522
+        width: 159
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 691da430e8e8b7548b0dc04d5626b23c
+      internalID: 8258281209789869791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_4"
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 1522
+        width: 159
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b778e6f646842b4c96dabb7e6c2c6b6
+      internalID: 859505765256811565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_5"
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 1522
+        width: 159
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 296df230be32c174780275f425bd1b52
+      internalID: -4156801165435305189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_6"
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 1522
+        width: 160
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42fd068f61d2ac94cb1850d5cdf8810c
+      internalID: 5953793575989766330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_7"
+      rect:
+        serializedVersion: 2
+        x: 1817
+        y: 1527
+        width: 135
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b6d34bb9af7a72498213f5d462ca362
+      internalID: 287082282945741649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_16"
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1105
+        width: 549
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f233bae58ca15a478cd41cb96f78355
+      internalID: 2182373629324752328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_17"
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1105
+        width: 578
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e026e735b4140944980c5b7afb6e2af1
+      internalID: 4600262668564663723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_18"
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 916
+        width: 559
+        height: 347
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 65, y: 84, z: 85, w: 72}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e524f21459a0784b9071ba1c2e79403
+      internalID: 921475127546883165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_21"
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 269
+        width: 757
+        height: 562
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 846974640213b084c9e3de6ca2f99631
+      internalID: 6883585942934642937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_22"
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 442
+        width: 515
+        height: 369
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 075d26d21634b9745a2160e9363c06e3
+      internalID: 5094970692784126285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_23"
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1328
+        width: 496
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: beb2a13ebf9da514abc4f68244f2d3e9
+      internalID: -8202022290393707063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_8"
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 1326
+        width: 160
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72f2e37190c81804b8f869cae7f4dcfd
+      internalID: -5197669736857915124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_9"
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 1323
+        width: 160
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9a8cc19a89a6884cbd8b12d2e32f391
+      internalID: -8972290150315696473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_10"
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 1325
+        width: 159
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e95482ea37754544b901efdedd27f4a4
+      internalID: 2970746398339721528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_11"
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 1324
+        width: 159
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 724faa22b00460d4483b14bd44eeeb95
+      internalID: -3846935317519785125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_12"
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 1325
+        width: 159
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b24eaf9f35026ba4cb826d0e2140031b
+      internalID: 3201259301016913723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_13"
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 1324
+        width: 160
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68bb94dd8636c2a42949c66a79e28e53
+      internalID: -2036698802733172924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_14"
+      rect:
+        serializedVersion: 2
+        x: 1814
+        y: 1331
+        width: 135
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6db24991c9f1eb409fc4898cfd34fca
+      internalID: 924853956863298451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_15"
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 894
+        width: 578
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dab4086e7b14c1040b1b62cb3f636ed8
+      internalID: 4621495856771078023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BOT\xD5ES_CALDEIR\xC3O_19"
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 896
+        width: 549
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c05ee36172c008c429d17dbfd2f7e535
+      internalID: 7182975808179075695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "BOT\xD5ES_CALDEIR\xC3O_0": 5909878287464583489
+      "BOT\xD5ES_CALDEIR\xC3O_1": -6788119893484821802
+      "BOT\xD5ES_CALDEIR\xC3O_10": 2970746398339721528
+      "BOT\xD5ES_CALDEIR\xC3O_11": -3846935317519785125
+      "BOT\xD5ES_CALDEIR\xC3O_12": 3201259301016913723
+      "BOT\xD5ES_CALDEIR\xC3O_13": -2036698802733172924
+      "BOT\xD5ES_CALDEIR\xC3O_14": 924853956863298451
+      "BOT\xD5ES_CALDEIR\xC3O_15": 4621495856771078023
+      "BOT\xD5ES_CALDEIR\xC3O_16": 2182373629324752328
+      "BOT\xD5ES_CALDEIR\xC3O_17": 4600262668564663723
+      "BOT\xD5ES_CALDEIR\xC3O_18": 921475127546883165
+      "BOT\xD5ES_CALDEIR\xC3O_19": 7182975808179075695
+      "BOT\xD5ES_CALDEIR\xC3O_2": -918687920550764743
+      "BOT\xD5ES_CALDEIR\xC3O_21": 6883585942934642937
+      "BOT\xD5ES_CALDEIR\xC3O_22": 5094970692784126285
+      "BOT\xD5ES_CALDEIR\xC3O_23": -8202022290393707063
+      "BOT\xD5ES_CALDEIR\xC3O_3": 8258281209789869791
+      "BOT\xD5ES_CALDEIR\xC3O_4": 859505765256811565
+      "BOT\xD5ES_CALDEIR\xC3O_5": -4156801165435305189
+      "BOT\xD5ES_CALDEIR\xC3O_6": 5953793575989766330
+      "BOT\xD5ES_CALDEIR\xC3O_7": 287082282945741649
+      "BOT\xD5ES_CALDEIR\xC3O_8": -5197669736857915124
+      "BOT\xD5ES_CALDEIR\xC3O_9": -8972290150315696473
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

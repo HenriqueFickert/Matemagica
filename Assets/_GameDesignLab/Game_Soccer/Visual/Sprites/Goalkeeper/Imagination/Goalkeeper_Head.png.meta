@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: e257204f1e03319479ca7f0fef91d46c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -920084149521446861
+    second: Goalkeeper_Head_0
+  - first:
+      213: 1742155424775565733
+    second: Goalkeeper_Head_1
+  - first:
+      213: -2610977605534449852
+    second: Goalkeeper_Head_2
+  - first:
+      213: -3625198096245366092
+    second: Goalkeeper_Head_3
+  - first:
+      213: -7871986866658490688
+    second: Goalkeeper_Head_4
+  - first:
+      213: -873328666227509253
+    second: Goalkeeper_Head_5
+  - first:
+      213: 3492730513385573232
+    second: Goalkeeper_Head_6
+  - first:
+      213: 7634330019182296010
+    second: Goalkeeper_Head_7
+  - first:
+      213: 840610204409170898
+    second: Goalkeeper_Head_8
+  - first:
+      213: 2699490266792935948
+    second: Goalkeeper_Head_9
+  - first:
+      213: -7173744907150286182
+    second: Goalkeeper_Head_10
+  - first:
+      213: -7118217013182302791
+    second: Goalkeeper_Head_11
+  - first:
+      213: 6500915186832015388
+    second: Goalkeeper_Head_12
+  - first:
+      213: -414390775124357752
+    second: Goalkeeper_Head_13
+  - first:
+      213: 302658095495831583
+    second: Goalkeeper_Head_14
+  - first:
+      213: 8972129365013139289
+    second: Goalkeeper_Head_15
+  - first:
+      213: -7749647115637917431
+    second: Goalkeeper_Head_16
+  - first:
+      213: 8144262780199009351
+    second: Goalkeeper_Head_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Goalkeeper_Head_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1255
+        width: 353
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83342cda3b72e3442a278032bb0f98db
+      internalID: -920084149521446861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goalkeeper_Head_1
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 1255
+        width: 353
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 038b840fe1e07f24eaa3e223584c4c2e
+      internalID: 1742155424775565733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goalkeeper_Head_2
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1255
+        width: 353
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de1a735b1f95910458354ce5235bd641
+      internalID: -2610977605534449852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goalkeeper_Head_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1004
+        width: 353
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b42b1cd8e06db84ab731b5ac36f6f0f
+      internalID: -3625198096245366092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goalkeeper_Head_4
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 1004
+        width: 353
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74b601807929c3f44829f917d5f628e8
+      internalID: -7871986866658490688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goalkeeper_Head_5
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1004
+        width: 353
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6056e7c9a915ee42ab3f64776079ef7
+      internalID: -873328666227509253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goalkeeper_Head_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 753
+        width: 353
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e61377ee2aa33447ae610ecd4ed84a8
+      internalID: 3492730513385573232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goalkeeper_Head_7
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 753
+        width: 353
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5929ea65b7f5714ca03ea0d25c0a9fc
+      internalID: 7634330019182296010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goalkeeper_Head_8
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 753
+        width: 353
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 089f329901804ab459b6c710f081a067
+      internalID: 840610204409170898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goalkeeper_Head_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 502
+        width: 353
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55b807ecc0fb76e44b8cef6ce1498a6a
+      internalID: 2699490266792935948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goalkeeper_Head_10
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 502
+        width: 353
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81c580b1e1a7d1241b5fb13dfb98cb6d
+      internalID: -7173744907150286182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goalkeeper_Head_11
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 502
+        width: 353
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 024ff85a58117ee438d8c90297a9ccde
+      internalID: -7118217013182302791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goalkeeper_Head_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 251
+        width: 353
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cae948c92788a24c96f93ed0ed98378
+      internalID: 6500915186832015388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goalkeeper_Head_13
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 251
+        width: 353
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b31a5a8d01d9ab44d96217bda5366cc3
+      internalID: -414390775124357752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goalkeeper_Head_14
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 251
+        width: 353
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e70f9ef9544b49b4c9db528e993890a6
+      internalID: 302658095495831583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goalkeeper_Head_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 353
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15382df0a311abc4db638365047d02e3
+      internalID: 8972129365013139289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goalkeeper_Head_16
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 0
+        width: 353
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34af3f87a36bbed44befe1aaaa62b647
+      internalID: -7749647115637917431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Goalkeeper_Head_18
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 0
+        width: 353
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 228e639a2f6db2b459c39f430a1fad76
+      internalID: 8144262780199009351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Goalkeeper_Head_0: -920084149521446861
+      Goalkeeper_Head_1: 1742155424775565733
+      Goalkeeper_Head_10: -7173744907150286182
+      Goalkeeper_Head_11: -7118217013182302791
+      Goalkeeper_Head_12: 6500915186832015388
+      Goalkeeper_Head_13: -414390775124357752
+      Goalkeeper_Head_14: 302658095495831583
+      Goalkeeper_Head_15: 8972129365013139289
+      Goalkeeper_Head_16: -7749647115637917431
+      Goalkeeper_Head_18: 8144262780199009351
+      Goalkeeper_Head_2: -2610977605534449852
+      Goalkeeper_Head_3: -3625198096245366092
+      Goalkeeper_Head_4: -7871986866658490688
+      Goalkeeper_Head_5: -873328666227509253
+      Goalkeeper_Head_6: 3492730513385573232
+      Goalkeeper_Head_7: 7634330019182296010
+      Goalkeeper_Head_8: 840610204409170898
+      Goalkeeper_Head_9: 2699490266792935948
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

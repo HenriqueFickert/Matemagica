@@ -1,0 +1,898 @@
+fileFormatVersion: 2
+guid: 34ca3258f8234034e92f909b79a0f810
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 504649636190111659
+    second: "BOT\xD5ES_FUTEBOL_0"
+  - first:
+      213: -8471200928938395338
+    second: "BOT\xD5ES_FUTEBOL_1"
+  - first:
+      213: 2547686948947885457
+    second: "BOT\xD5ES_FUTEBOL_2"
+  - first:
+      213: 4593899283151075074
+    second: "BOT\xD5ES_FUTEBOL_3"
+  - first:
+      213: -507542614270307386
+    second: "BOT\xD5ES_FUTEBOL_4"
+  - first:
+      213: -3401569638864656279
+    second: "BOT\xD5ES_FUTEBOL_5"
+  - first:
+      213: 1376306183565593159
+    second: "BOT\xD5ES_FUTEBOL_6"
+  - first:
+      213: 894149513891314688
+    second: "BOT\xD5ES_FUTEBOL_7"
+  - first:
+      213: 3034206302164626459
+    second: "BOT\xD5ES_FUTEBOL_8"
+  - first:
+      213: 7532599291973505195
+    second: "BOT\xD5ES_FUTEBOL_9"
+  - first:
+      213: 2674588955242573181
+    second: "BOT\xD5ES_FUTEBOL_10"
+  - first:
+      213: 7311322244356655350
+    second: "BOT\xD5ES_FUTEBOL_11"
+  - first:
+      213: 1217569953375909264
+    second: "BOT\xD5ES_FUTEBOL_12"
+  - first:
+      213: -7793613099402511481
+    second: "BOT\xD5ES_FUTEBOL_13"
+  - first:
+      213: 4314707048009924683
+    second: "BOT\xD5ES_FUTEBOL_14"
+  - first:
+      213: 6292195830214792977
+    second: "BOT\xD5ES_FUTEBOL_15"
+  - first:
+      213: 4645011417621543512
+    second: "BOT\xD5ES_FUTEBOL_16"
+  - first:
+      213: -8557711634461307660
+    second: "BOT\xD5ES_FUTEBOL_17"
+  - first:
+      213: -7269325229917384233
+    second: "BOT\xD5ES_FUTEBOL_18"
+  - first:
+      213: 7687584799204947762
+    second: "BOT\xD5ES_FUTEBOL_19"
+  - first:
+      213: 5091659380584210961
+    second: "BOT\xD5ES_FUTEBOL_20"
+  - first:
+      213: -2555030970764044316
+    second: "BOT\xD5ES_FUTEBOL_21"
+  - first:
+      213: -8826448872149779837
+    second: SoccerBtn_Jogar_Default
+  - first:
+      213: -4702894281793067619
+    second: SoccerBtn_Home_Default
+  - first:
+      213: -2268710616628067263
+    second: SoccerBtn_Help_Default
+  - first:
+      213: -6180346049903210676
+    second: SoccerBtn_Info_Default
+  - first:
+      213: 5032755290421369312
+    second: SoccerBtn_Sound_Default
+  - first:
+      213: 5781538985657881755
+    second: SoccerBtn_Mute_Default
+  - first:
+      213: -1440727593417232130
+    second: SoccerBtn_Retry_Default
+  - first:
+      213: -486881840704568740
+    second: SoccerBtn_Pause_Default
+  - first:
+      213: 1633325879936421522
+    second: SoccerBtn_Jogar_Pressed
+  - first:
+      213: 7310969743618267013
+    second: SoccerBtn_Home_Pressed
+  - first:
+      213: -6566025373814452226
+    second: SoccerBtn_Help_Pressed
+  - first:
+      213: 1518438930622645601
+    second: SoccerBtn_Iinfo_Pressed
+  - first:
+      213: -1556826655237810845
+    second: SoccerBtn_Sound_Pressed
+  - first:
+      213: 6349803695595388572
+    second: SoccerBtn_Mute_Pressed
+  - first:
+      213: 1296132423238542638
+    second: SoccerBtn_Retry_Pressed
+  - first:
+      213: 1189468570544673434
+    second: SoccerBtn_Pause_Pressed
+  - first:
+      213: 1888150173391538549
+    second: SoccerBtn_Continue_Default
+  - first:
+      213: -4911456477195216059
+    second: SoccerBtn_NextLevel_Default
+  - first:
+      213: -4425440230514012954
+    second: SoccerPanel_Big
+  - first:
+      213: -5428218483358475048
+    second: SoccerBtn_Continue_Pressed
+  - first:
+      213: 9216802997970294789
+    second: SoccerBtn_NextLevel_Pressed
+  - first:
+      213: 2998730506235149332
+    second: SoccerPanel_Small
+  - first:
+      213: -3812344708416070881
+    second: SoccerPanel_Score_Background
+  - first:
+      213: -6247506395538649338
+    second: SoccerPanel_Timer_Background
+  - first:
+      213: -7873905122913966518
+    second: SoccerPanel_Score_Fill
+  - first:
+      213: -937340802252313522
+    second: SoccerPanel_Score_Border
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SoccerBtn_Jogar_Default
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 1201
+        width: 491
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9be7aa1231bde6442a59308f100fd35e
+      internalID: -8826448872149779837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerBtn_Home_Default
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1215
+        width: 161
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8860c423d09c454ea519b8b38bc3efe
+      internalID: -4702894281793067619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerBtn_Help_Default
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 1215
+        width: 161
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee9b4829faa9e2a4d83e95648ca1eade
+      internalID: -2268710616628067263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerBtn_Info_Default
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 1215
+        width: 161
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2f82a21c88efbf4f906c76fa667829f
+      internalID: -6180346049903210676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerBtn_Sound_Default
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 1213
+        width: 160
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b767090f65da0a4881684881ef16bb5
+      internalID: 5032755290421369312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerBtn_Mute_Default
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 1213
+        width: 160
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4b1eebac1e7e834b88663f132ac4960
+      internalID: 5781538985657881755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerBtn_Retry_Default
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 1211
+        width: 160
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48950ef63d4c71d44b898ef53f9b763d
+      internalID: -1440727593417232130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerBtn_Pause_Default
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 1211
+        width: 160
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17aa4ccc826f3cc429ad5104332a076e
+      internalID: -486881840704568740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerBtn_Jogar_Pressed
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1005
+        width: 489
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4962cee986231174797fb3c9dec78022
+      internalID: 1633325879936421522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerBtn_Home_Pressed
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 1019
+        width: 161
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 473dcbed684fffd4aa3720c4f2aed249
+      internalID: 7310969743618267013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerBtn_Help_Pressed
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 1019
+        width: 160
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1ce27f2a40ba7a4eb45434fc8472598
+      internalID: -6566025373814452226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerBtn_Iinfo_Pressed
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 1019
+        width: 161
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa382e9546fece240bc4c3466e49b84d
+      internalID: 1518438930622645601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerBtn_Sound_Pressed
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 1017
+        width: 160
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b7c1173863e09246a6615aa280bdbc5
+      internalID: -1556826655237810845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerBtn_Mute_Pressed
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 1017
+        width: 161
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 255064152e002c24d9616aefff991e29
+      internalID: 6349803695595388572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerBtn_Retry_Pressed
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 1017
+        width: 160
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28a9212f5c0b93c438e14cce2f4d82ed
+      internalID: 1296132423238542638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerBtn_Pause_Pressed
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 1017
+        width: 160
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c5cb311bba08334997a2cd5798ad861
+      internalID: 1189468570544673434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerBtn_Continue_Default
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 745
+        width: 491
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ca4b4882b8e40548a68809404ce3485
+      internalID: 1888150173391538549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerBtn_NextLevel_Default
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 745
+        width: 489
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00a7c2a838ab1314aba1ef2c4ce1b291
+      internalID: -4911456477195216059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerPanel_Big
+      rect:
+        serializedVersion: 2
+        x: 1241
+        y: 523
+        width: 450
+        height: 381
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 29, y: 30, z: 32, w: 29}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fda7678dd8ca8e44b00509c477acf43
+      internalID: -4425440230514012954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerBtn_Continue_Pressed
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 549
+        width: 490
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e7f1f6e43fa166458bd9fe1923edc0b
+      internalID: -5428218483358475048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerBtn_NextLevel_Pressed
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 549
+        width: 489
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65afa2d443f99df4eb34434b25d42f88
+      internalID: 9216802997970294789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerPanel_Small
+      rect:
+        serializedVersion: 2
+        x: 1751
+        y: 523
+        width: 334
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 39, y: 32, z: 35, w: 29}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6cca2af365bb134b8fe943ca283dbdf
+      internalID: 2998730506235149332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerPanel_Score_Background
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 250
+        width: 683
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33fd9cba81e2bd64eba840cd90ae9115
+      internalID: -3812344708416070881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerPanel_Timer_Background
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 261
+        width: 233
+        height: 233
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83b1fac628143554ca203a0335c088c4
+      internalID: -6247506395538649338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerPanel_Score_Fill
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 156
+        width: 485
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bf120d5262ac324d8cefa249c93cb81
+      internalID: -7873905122913966518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoccerPanel_Score_Border
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 68
+        width: 500
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5133f001d89fdb44d8dca631c0f70c7c
+      internalID: -937340802252313522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SoccerBtn_Continue_Default: 1888150173391538549
+      SoccerBtn_Continue_Pressed: -5428218483358475048
+      SoccerBtn_Help_Default: -2268710616628067263
+      SoccerBtn_Help_Pressed: -6566025373814452226
+      SoccerBtn_Home_Default: -4702894281793067619
+      SoccerBtn_Home_Pressed: 7310969743618267013
+      SoccerBtn_Iinfo_Pressed: 1518438930622645601
+      SoccerBtn_Info_Default: -6180346049903210676
+      SoccerBtn_Jogar_Default: -8826448872149779837
+      SoccerBtn_Jogar_Pressed: 1633325879936421522
+      SoccerBtn_Mute_Default: 5781538985657881755
+      SoccerBtn_Mute_Pressed: 6349803695595388572
+      SoccerBtn_NextLevel_Default: -4911456477195216059
+      SoccerBtn_NextLevel_Pressed: 9216802997970294789
+      SoccerBtn_Pause_Default: -486881840704568740
+      SoccerBtn_Pause_Pressed: 1189468570544673434
+      SoccerBtn_Retry_Default: -1440727593417232130
+      SoccerBtn_Retry_Pressed: 1296132423238542638
+      SoccerBtn_Sound_Default: 5032755290421369312
+      SoccerBtn_Sound_Pressed: -1556826655237810845
+      SoccerPanel_Big: -4425440230514012954
+      SoccerPanel_Score_Background: -3812344708416070881
+      SoccerPanel_Score_Border: -937340802252313522
+      SoccerPanel_Score_Fill: -7873905122913966518
+      SoccerPanel_Small: 2998730506235149332
+      SoccerPanel_Timer_Background: -6247506395538649338
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: e559b2f373359954881420ad1507b1bc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6378073009892224511
+    second: anima_coruja_sprite_0
+  - first:
+      213: 2422526380574600442
+    second: anima_coruja_sprite_1
+  - first:
+      213: -7769715241068189566
+    second: anima_coruja_sprite_2
+  - first:
+      213: 1795251614665401923
+    second: anima_coruja_sprite_3
+  - first:
+      213: 440432216866347218
+    second: anima_coruja_sprite_4
+  - first:
+      213: 6403714337108257414
+    second: anima_coruja_sprite_5
+  - first:
+      213: 7079977970307542662
+    second: anima_coruja_sprite_6
+  - first:
+      213: 5473964071436871554
+    second: anima_coruja_sprite_7
+  - first:
+      213: -263462284809923239
+    second: anima_coruja_sprite_8
+  - first:
+      213: 3594040998348670811
+    second: anima_coruja_sprite_9
+  - first:
+      213: 3162345361585870104
+    second: anima_coruja_sprite_10
+  - first:
+      213: 6167809696167887652
+    second: anima_coruja_sprite_11
+  - first:
+      213: 2438328225390502082
+    second: anima_coruja_sprite_12
+  - first:
+      213: -8432389478211491153
+    second: anima_coruja_sprite_13
+  - first:
+      213: -4884588638047913080
+    second: anima_coruja_sprite_14
+  - first:
+      213: -468802702001024685
+    second: anima_coruja_sprite_15
+  - first:
+      213: -235903313800029096
+    second: anima_coruja_sprite_16
+  - first:
+      213: 8046532754545397654
+    second: anima_coruja_sprite_17
+  - first:
+      213: -5453465750267115606
+    second: anima_coruja_sprite_18
+  - first:
+      213: 9216119126992559122
+    second: anima_coruja_sprite_19
+  - first:
+      213: 8196176915682063982
+    second: anima_coruja_sprite_20
+  - first:
+      213: -6547973975409398668
+    second: anima_coruja_sprite_21
+  - first:
+      213: 2514280664339048708
+    second: anima_coruja_sprite_22
+  - first:
+      213: 4201144683981837271
+    second: anima_coruja_sprite_23
+  - first:
+      213: 7541148038670444520
+    second: anima_coruja_sprite_24
+  - first:
+      213: 3090708737583682710
+    second: anima_coruja_sprite_25
+  - first:
+      213: -5406174788843870977
+    second: anima_coruja_sprite_26
+  - first:
+      213: -4118371679316126490
+    second: anima_coruja_sprite_27
+  - first:
+      213: 5087787197258017616
+    second: anima_coruja_sprite_28
+  - first:
+      213: -9129112168145172720
+    second: anima_coruja_sprite_29
+  - first:
+      213: 8040820481134814210
+    second: anima_coruja_sprite_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: anima_coruja_sprite_0
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 604
+        width: 203
+        height: 350
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c95ed9aa7c581d54187009a7e2dd64e6
+      internalID: -6378073009892224511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_1
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 601
+        width: 233
+        height: 340
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c184f676b2ba5e4cae3d54bd40f93b3
+      internalID: 2422526380574600442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_2
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 604
+        width: 203
+        height: 350
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b73f1617f943ca45b786abb5817bbe6
+      internalID: -7769715241068189566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_3
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 607
+        width: 247
+        height: 342
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cda6af0e00eabc4eb9bcb67fa3a7364
+      internalID: 1795251614665401923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_4
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 588
+        width: 206
+        height: 415
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76ac207c791cf8a44911ae0cbee959cc
+      internalID: 440432216866347218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_5
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 617
+        width: 371
+        height: 348
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a89879362ce5dd49828a691e62a58c3
+      internalID: 6403714337108257414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_6
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 879
+        width: 10
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 420b8b8f15d72a844a539cbbaa697498
+      internalID: 7079977970307542662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_7
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 588
+        width: 222
+        height: 415
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d889c9bbd1bd58c4eba45eab38a2475a
+      internalID: 5473964071436871554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_8
+      rect:
+        serializedVersion: 2
+        x: 2174
+        y: 609
+        width: 289
+        height: 345
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffca7af2fb0461942916fa0e97b443e1
+      internalID: -263462284809923239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_9
+      rect:
+        serializedVersion: 2
+        x: 2497
+        y: 604
+        width: 239
+        height: 350
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88fa76868dd2d854c94253472a0cba9d
+      internalID: 3594040998348670811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_10
+      rect:
+        serializedVersion: 2
+        x: 2777
+        y: 601
+        width: 235
+        height: 340
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d04640ad2e585c46a143dcdd08c944d
+      internalID: 3162345361585870104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_11
+      rect:
+        serializedVersion: 2
+        x: 3081
+        y: 604
+        width: 239
+        height: 350
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3973d2af967183047bacdc71d00e886e
+      internalID: 6167809696167887652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_12
+      rect:
+        serializedVersion: 2
+        x: 3424
+        y: 588
+        width: 225
+        height: 415
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb2ef3bd316cccf44b04d171e6c4a3e3
+      internalID: 2438328225390502082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_13
+      rect:
+        serializedVersion: 2
+        x: 3756
+        y: 636
+        width: 370
+        height: 335
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 176e46fa8c7a12c42ad10447e333dae3
+      internalID: -8432389478211491153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_14
+      rect:
+        serializedVersion: 2
+        x: 4222
+        y: 520
+        width: 321
+        height: 432
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c90887448e9f9f74da2e4af3c7553669
+      internalID: -4884588638047913080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_15
+      rect:
+        serializedVersion: 2
+        x: 4645
+        y: 526
+        width: 340
+        height: 415
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97fb28d3884c6ae448487f26392ec594
+      internalID: -468802702001024685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_16
+      rect:
+        serializedVersion: 2
+        x: 5072
+        y: 542
+        width: 299
+        height: 412
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b70d0eb07482c4447a205ec157a120e9
+      internalID: -235903313800029096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_17
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 634
+        width: 9
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d027059652bfab459cebbefeddabd0a
+      internalID: 8046532754545397654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_18
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 93
+        width: 322
+        height: 436
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cace5c9f2eb63548ab6463c2f0da9df
+      internalID: -5453465750267115606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_19
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 63
+        width: 387
+        height: 458
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f9edd9ff4f16e046beef215999d4a5a
+      internalID: 9216119126992559122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_20
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 103
+        width: 371
+        height: 418
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fde89754f300ca24d8f04a3204e9c3c4
+      internalID: 8196176915682063982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_21
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 433
+        width: 11
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50d0a34ef6a634d43b3a21365b57a12a
+      internalID: -6547973975409398668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_22
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 99
+        width: 393
+        height: 422
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3592c9b0ed6e6e748a54a9aeb6062e13
+      internalID: 2514280664339048708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_23
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 435
+        width: 10
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d886eecad962fe048a825889c6b8c438
+      internalID: 4201144683981837271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_24
+      rect:
+        serializedVersion: 2
+        x: 2023
+        y: 135
+        width: 223
+        height: 416
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ef1c0bd4a192144293c0e57701b9477
+      internalID: 7541148038670444520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_25
+      rect:
+        serializedVersion: 2
+        x: 2415
+        y: 151
+        width: 281
+        height: 343
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de3d81c267571ff449ffc2fd08f0dee5
+      internalID: 3090708737583682710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_26
+      rect:
+        serializedVersion: 2
+        x: 2841
+        y: 154
+        width: 240
+        height: 348
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49f0b1adf8c6ef24082728683b1a2864
+      internalID: -5406174788843870977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_27
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 364
+        width: 4
+        height: 5
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d695f1870eb6cb40a1928f1f141b475
+      internalID: -4118371679316126490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_28
+      rect:
+        serializedVersion: 2
+        x: 2407
+        y: 179
+        width: 9
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34eafc0104c48954cb826f4606a88e3b
+      internalID: 5087787197258017616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_29
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 90
+        width: 9
+        height: 9
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac2b305d40cd8334796a14b3ce97e7ff
+      internalID: -9129112168145172720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: anima_coruja_sprite_30
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 92
+        width: 21
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c549eaf0386c244b880343fb45e7c8f
+      internalID: 8040820481134814210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      anima_coruja_sprite_0: -6378073009892224511
+      anima_coruja_sprite_1: 2422526380574600442
+      anima_coruja_sprite_10: 3162345361585870104
+      anima_coruja_sprite_11: 6167809696167887652
+      anima_coruja_sprite_12: 2438328225390502082
+      anima_coruja_sprite_13: -8432389478211491153
+      anima_coruja_sprite_14: -4884588638047913080
+      anima_coruja_sprite_15: -468802702001024685
+      anima_coruja_sprite_16: -235903313800029096
+      anima_coruja_sprite_17: 8046532754545397654
+      anima_coruja_sprite_18: -5453465750267115606
+      anima_coruja_sprite_19: 9216119126992559122
+      anima_coruja_sprite_2: -7769715241068189566
+      anima_coruja_sprite_20: 8196176915682063982
+      anima_coruja_sprite_21: -6547973975409398668
+      anima_coruja_sprite_22: 2514280664339048708
+      anima_coruja_sprite_23: 4201144683981837271
+      anima_coruja_sprite_24: 7541148038670444520
+      anima_coruja_sprite_25: 3090708737583682710
+      anima_coruja_sprite_26: -5406174788843870977
+      anima_coruja_sprite_27: -4118371679316126490
+      anima_coruja_sprite_28: 5087787197258017616
+      anima_coruja_sprite_29: -9129112168145172720
+      anima_coruja_sprite_3: 1795251614665401923
+      anima_coruja_sprite_30: 8040820481134814210
+      anima_coruja_sprite_4: 440432216866347218
+      anima_coruja_sprite_5: 6403714337108257414
+      anima_coruja_sprite_6: 7079977970307542662
+      anima_coruja_sprite_7: 5473964071436871554
+      anima_coruja_sprite_8: -263462284809923239
+      anima_coruja_sprite_9: 3594040998348670811
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

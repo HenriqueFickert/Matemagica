@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 15fa81fd4ba513441a515300c01f26d8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9201273932588310829
+    second: Player_Vitoria_425X470_0
+  - first:
+      213: 7950856606013560982
+    second: Player_Vitoria_425X470_1
+  - first:
+      213: -2149588913631128724
+    second: Player_Vitoria_425X470_2
+  - first:
+      213: -4251749450011069798
+    second: Player_Vitoria_425X470_3
+  - first:
+      213: -8806882450091397192
+    second: Player_Vitoria_425X470_4
+  - first:
+      213: -2812261637479728861
+    second: Player_Vitoria_425X470_5
+  - first:
+      213: -8784544068968423584
+    second: Player_Vitoria_425X470_6
+  - first:
+      213: 1847985354926606637
+    second: Player_Vitoria_425X470_7
+  - first:
+      213: 6467100867381831090
+    second: Player_Vitoria_425X470_8
+  - first:
+      213: 5900587059954590581
+    second: Player_Vitoria_425X470_9
+  - first:
+      213: -5631454695625662460
+    second: Player_Vitoria_425X470_10
+  - first:
+      213: 4978665266334052520
+    second: Player_Vitoria_425X470_11
+  - first:
+      213: -2459858826490677228
+    second: Player_Vitoria_425X470_12
+  - first:
+      213: -1216377614207847445
+    second: Player_Vitoria_425X470_13
+  - first:
+      213: -8350821289291580792
+    second: Player_Vitoria_425X470_14
+  - first:
+      213: -1974065921229303065
+    second: Player_Vitoria_425X470_15
+  - first:
+      213: -9210600326308817915
+    second: Player_Vitoria_425X470_16
+  - first:
+      213: 69314024381793701
+    second: Player_Vitoria_425X470_17
+  - first:
+      213: 5253101096358357319
+    second: Player_Vitoria_425X470_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Lumin
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Player_Vitoria_425X470_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 425
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae925000200660448a43c92d99f66891
+      internalID: 9201273932588310829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Vitoria_425X470_1
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 0
+        width: 425
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47d0ab3cbf9a4864a9d4c611a5184165
+      internalID: 7950856606013560982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Vitoria_425X470_2
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 0
+        width: 425
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4cd34b2d17278344a45f2e24b9e7748
+      internalID: -2149588913631128724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Vitoria_425X470_3
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 0
+        width: 425
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18f9c7124d1d7c649a41e70f3f0f19c1
+      internalID: -4251749450011069798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Vitoria_425X470_4
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 0
+        width: 425
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6233b1ab5d96c2f418eec7c7acee59d7
+      internalID: -8806882450091397192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Vitoria_425X470_5
+      rect:
+        serializedVersion: 2
+        x: 2125
+        y: 0
+        width: 425
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b81b58424081e6a44b90bc33f1dc3772
+      internalID: -2812261637479728861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Vitoria_425X470_6
+      rect:
+        serializedVersion: 2
+        x: 2550
+        y: 0
+        width: 425
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa4a886a849dee446b25d7b842c83273
+      internalID: -8784544068968423584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Vitoria_425X470_7
+      rect:
+        serializedVersion: 2
+        x: 2975
+        y: 0
+        width: 425
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8b87cbdb3d246942a6bb937a389e923
+      internalID: 1847985354926606637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Vitoria_425X470_8
+      rect:
+        serializedVersion: 2
+        x: 3400
+        y: 0
+        width: 425
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5bb227a5508f0d449c23e8622a0b767
+      internalID: 6467100867381831090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Vitoria_425X470_9
+      rect:
+        serializedVersion: 2
+        x: 3825
+        y: 0
+        width: 425
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9a920ead0cd79b459c465a7f470fcb6
+      internalID: 5900587059954590581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Vitoria_425X470_10
+      rect:
+        serializedVersion: 2
+        x: 4250
+        y: 0
+        width: 425
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 628e9ad8d52c07a48835c3a47a16b0d9
+      internalID: -5631454695625662460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Vitoria_425X470_11
+      rect:
+        serializedVersion: 2
+        x: 4675
+        y: 0
+        width: 425
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 203d21d5585637147bf09916a8996e77
+      internalID: 4978665266334052520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Vitoria_425X470_12
+      rect:
+        serializedVersion: 2
+        x: 5100
+        y: 0
+        width: 425
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52a1f34f94612174ea50f0cecaa86801
+      internalID: -2459858826490677228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Vitoria_425X470_13
+      rect:
+        serializedVersion: 2
+        x: 5525
+        y: 0
+        width: 425
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a49c53ed391ab948a8e233752c17f71
+      internalID: -1216377614207847445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Vitoria_425X470_14
+      rect:
+        serializedVersion: 2
+        x: 5950
+        y: 0
+        width: 425
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62e0356075e37b34181a115dc9340f4e
+      internalID: -8350821289291580792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Vitoria_425X470_15
+      rect:
+        serializedVersion: 2
+        x: 6375
+        y: 0
+        width: 425
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66bf602f87b146348b5d140f9bdd12f2
+      internalID: -1974065921229303065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Vitoria_425X470_16
+      rect:
+        serializedVersion: 2
+        x: 6800
+        y: 0
+        width: 425
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f5989e40aef0a049b036ac5a5176760
+      internalID: -9210600326308817915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Vitoria_425X470_17
+      rect:
+        serializedVersion: 2
+        x: 7225
+        y: 0
+        width: 425
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63487809fa6eb524faf91fccefb97187
+      internalID: 69314024381793701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Vitoria_425X470_18
+      rect:
+        serializedVersion: 2
+        x: 7650
+        y: 0
+        width: 425
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5edd2e93c2fc54b43b0ccf84a3f78e03
+      internalID: 5253101096358357319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Player_Vitoria_425X470_0: 9201273932588310829
+      Player_Vitoria_425X470_1: 7950856606013560982
+      Player_Vitoria_425X470_10: -5631454695625662460
+      Player_Vitoria_425X470_11: 4978665266334052520
+      Player_Vitoria_425X470_12: -2459858826490677228
+      Player_Vitoria_425X470_13: -1216377614207847445
+      Player_Vitoria_425X470_14: -8350821289291580792
+      Player_Vitoria_425X470_15: -1974065921229303065
+      Player_Vitoria_425X470_16: -9210600326308817915
+      Player_Vitoria_425X470_17: 69314024381793701
+      Player_Vitoria_425X470_18: 5253101096358357319
+      Player_Vitoria_425X470_2: -2149588913631128724
+      Player_Vitoria_425X470_3: -4251749450011069798
+      Player_Vitoria_425X470_4: -8806882450091397192
+      Player_Vitoria_425X470_5: -2812261637479728861
+      Player_Vitoria_425X470_6: -8784544068968423584
+      Player_Vitoria_425X470_7: 1847985354926606637
+      Player_Vitoria_425X470_8: 6467100867381831090
+      Player_Vitoria_425X470_9: 5900587059954590581
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

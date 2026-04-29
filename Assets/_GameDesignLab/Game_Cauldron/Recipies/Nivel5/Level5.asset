@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3eac53b09030ce4f9025b81d116cda1, type: 3}
+  m_Name: Level5
+  m_EditorClassIdentifier: 
+  recipes:
+  - {fileID: 11400000, guid: c652ce654fcc33c449a4c08227c23807, type: 2}
+  - {fileID: 11400000, guid: 4955b0903a1b8e745b52d42ffaf4a0be, type: 2}
+  - {fileID: 11400000, guid: 4fd9182974c559542afc96d2b1e9a026, type: 2}
+  - {fileID: 11400000, guid: f661d33e9b617234cb21db84108a443a, type: 2}
+  - {fileID: 11400000, guid: baa5dd2e0c70d934cb95fd92c210255c, type: 2}
+  - {fileID: 11400000, guid: 44d517c5954ad5e41813c648aa9938d3, type: 2}
+  - {fileID: 11400000, guid: b3b11ffc6471e1e468ba94293d4b4c45, type: 2}
+  - {fileID: 11400000, guid: 396efe73d95320c45bb49378a54bc9be, type: 2}
+  - {fileID: 11400000, guid: 00b488f693807144bb42c89c53388abe, type: 2}
+  - {fileID: 11400000, guid: f7a2c7501cb46ac4b8101ade4c5495d8, type: 2}

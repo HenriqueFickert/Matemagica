@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: cb033864e93c6de47aa005685f760083
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - storedSettings: {fileID: 11400000, guid: 4482a03474c55c14bacf768a2490cc44, type: 2}
+  - defaultSettings: {fileID: 11400000, guid: 581712e00be7b0145bb22d18358f712e, type: 2}
+  - masterSlider: {instanceID: 0}
+  - musicSlider: {instanceID: 0}
+  - effectsSlider: {instanceID: 0}
+  - fullScreenToggle: {instanceID: 0}
+  - resolutionDropdown: {instanceID: 0}
+  - qualityDropdown: {instanceID: 0}
+  executionOrder: 50
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

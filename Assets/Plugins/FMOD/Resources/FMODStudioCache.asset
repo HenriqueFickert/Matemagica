@@ -1,0 +1,4174 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-9209978098823640368
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Musica caldeir\xE3o/Ponto"
+  m_EditorClassIdentifier: 
+  Name: Ponto
+  Min: 0
+  Max: 10
+  Default: 0
+  Exists: 1
+--- !u!114 &-9186352797553584222
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Asas/Asas
+  m_EditorClassIdentifier: 
+  Name: Asas
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-9081458871776050261
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/CAULDRON.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/henri/OneDrive/\xC1rea de Trabalho/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/CAULDRON.bank"
+  SubDir: 
+  lastModified: 637121839791095356
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 21614
+  Exists: 1
+--- !u!114 &-9049107261319171435
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Feedback/Correto
+  m_EditorClassIdentifier: 
+  Name: Correto
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-9048987415704999131
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Answer
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Soccer/Answer
+  guid: 5dce6c35d576d5419d88a932ab550154
+  Banks:
+  - {fileID: -8624880612951525545}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 0
+--- !u!114 &-9024046825476272657
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Music
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Soccer/Music
+  guid: 0c6142b295b0fc45a373181147d5cc46
+  Banks:
+  - {fileID: 6810431761046764961}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 140892
+--- !u!114 &-8993814693259666478
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Pontos
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Soccer/Pontos
+  guid: 3686e40b7432fb43b54e9bc19bc4d8c2
+  Banks:
+  - {fileID: -8624880612951525545}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 25
+--- !u!114 &-8889620022629712249
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Musica caldeir\xE3o/Ponto"
+  m_EditorClassIdentifier: 
+  Name: Ponto
+  Min: 0
+  Max: 10
+  Default: 0
+  Exists: 1
+--- !u!114 &-8811241227081194577
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Musica Futebol/Ponto
+  m_EditorClassIdentifier: 
+  Name: Ponto
+  Min: 0
+  Max: 10
+  Default: 0
+  Exists: 1
+--- !u!114 &-8624880612951525545
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/SOCCER.bank
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorBankRef
+  Path: E:/Henrique/Matemagica/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/SOCCER.bank
+  SubDir: Assets/_GameDesignLab/_App/Audio/FMOD/Desktop
+  lastModified: 637121839792617071
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 23538
+  Exists: 1
+--- !u!114 &-8513983625275638432
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/GAME Cauldron/Explos\xE3o"
+  m_EditorClassIdentifier: 
+  Path: "event:/GAME Cauldron/Explos\xE3o"
+  guid: 43fabdae815b8f40a3fc1dbeda67ea13
+  Banks:
+  - {fileID: -8083367047426832625}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 1217
+--- !u!114 &-8491156531166982668
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/CAULDRON.assets.bank
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorBankRef
+  Path: E:/Henrique/Matemagica/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/CAULDRON.assets.bank
+  SubDir: Assets/_GameDesignLab/_App/Audio/FMOD/Desktop
+  lastModified: 637121839807628726
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 1672128
+  Exists: 1
+--- !u!114 &-8362181158703486076
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Click
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Soccer/Click
+  guid: 0a3b972cec99bb428545dc6a5977b568
+  Banks:
+  - {fileID: -8624880612951525545}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 299
+--- !u!114 &-8321159506160699185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/GAME Cauldron/Pegando po\xE7\xE3o"
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: "event:/GAME Cauldron/Pegando po\xE7\xE3o"
+  guid: 3f82326428c99c4fbe0397ebc1b10164
+  Banks:
+  - {fileID: 1439722800415916504}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 493
+--- !u!114 &-8191082361266785998
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Musica Futebol
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Soccer/Musica Futebol
+  guid: 3ed06fbf9ee007449d5deebfadefc0b8
+  Banks:
+  - {fileID: -8624880612951525545}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 6485216991492787305}
+  - {fileID: 3534157942830379602}
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 198747
+--- !u!114 &-8171063367894516206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Musica Futebol/Ponto
+  m_EditorClassIdentifier: 
+  Name: Ponto
+  Min: 0
+  Max: 10
+  Default: 0
+  Exists: 1
+--- !u!114 &-8161153681973701095
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Torcida/Torcida
+  m_EditorClassIdentifier: 
+  Name: Torcida
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-8083367047426832625
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/CAULDRON.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/henri/OneDrive/\xC1rea de Trabalho/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/CAULDRON.bank"
+  SubDir: 
+  lastModified: 637121839791095356
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 21614
+  Exists: 1
+--- !u!114 &-7970118894216071434
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Musica Futebol/No Grafico
+  m_EditorClassIdentifier: 
+  Name: No Grafico
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-7774685151906452459
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Feedback/Correto
+  m_EditorClassIdentifier: 
+  Name: Correto
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 0
+--- !u!114 &-7612609928032937683
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Music
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Soccer/Music
+  guid: 0c6142b295b0fc45a373181147d5cc46
+  Banks:
+  - {fileID: -8624880612951525545}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 140892
+--- !u!114 &-7602471611287630046
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Tempo acabou
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Soccer/Tempo acabou
+  guid: ee7b6b63be7f834fb0422cfbbc345e0d
+  Banks:
+  - {fileID: -8624880612951525545}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 2160
+--- !u!114 &-7434968535062113155
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Apito
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Soccer/Apito
+  guid: a7ac3f7a693cce4e950bc0ffb0758216
+  Banks:
+  - {fileID: -8624880612951525545}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 320
+--- !u!114 &-7261420711277439586
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Pontos
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Soccer/Pontos
+  guid: 3686e40b7432fb43b54e9bc19bc4d8c2
+  Banks:
+  - {fileID: 6810431761046764961}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 25
+--- !u!114 &-7237648126802392301
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Objetos no caldeir\xE3o/Objetos"
+  m_EditorClassIdentifier: 
+  Name: Objetos
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-6860213165163022349
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/SOCCER.assets.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/henri/OneDrive/\xC1rea de Trabalho/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/SOCCER.assets.bank"
+  SubDir: 
+  lastModified: 637121839809194549
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 2513600
+  Exists: 1
+--- !u!114 &-6818301718558637570
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/CAULDRON.assets.bank
+  m_EditorClassIdentifier: 
+  Path: D:/Unity Projects/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/CAULDRON.assets.bank
+  SubDir: 
+  lastModified: 637121313338543594
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 1672128
+  Exists: 1
+--- !u!114 &-6797852597706184940
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Feedback/Feedback
+  m_EditorClassIdentifier: 
+  Name: Feedback
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-6691415319744023550
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Coruja/Trazendo
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Cauldron/Coruja/Trazendo
+  guid: 5c041926f9cefd42a822b15a9af25d34
+  Banks:
+  - {fileID: 1439722800415916504}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 242
+--- !u!114 &-6507049471711389770
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Apito
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Soccer/Apito
+  guid: a7ac3f7a693cce4e950bc0ffb0758216
+  Banks:
+  - {fileID: 6810431761046764961}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 320
+--- !u!114 &-6427350946612504397
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Boss/Boss triste
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Soccer/Boss/Boss triste
+  guid: 5759123879301940a79cdd3a945a7302
+  Banks:
+  - {fileID: -8624880612951525545}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 580
+--- !u!114 &-6399177380855763777
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Feedback
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Soccer/Feedback
+  guid: bdba2036c875b84abfd479cd7a7c96ad
+  Banks:
+  - {fileID: 6810431761046764961}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -185750935157535197}
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 500
+--- !u!114 &-6390709795887736745
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Musica caldeir\xE3o/No Grafico"
+  m_EditorClassIdentifier: 
+  Name: No Grafico
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-6350180922483484833
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/GAME Cauldron/Bal\xF5es"
+  m_EditorClassIdentifier: 
+  Path: "event:/GAME Cauldron/Bal\xF5es"
+  guid: f7a99fc67fa74a47bca2b36901822aee
+  Banks:
+  - {fileID: -8083367047426832625}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -6333418490324354933}
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 460
+--- !u!114 &-6333418490324354933
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Bal\xF5es/Bal\xF5es"
+  m_EditorClassIdentifier: 
+  Name: "Bal\xF5es"
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-6283862579184787068
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Musica Futebol/Ponto
+  m_EditorClassIdentifier: 
+  Name: Ponto
+  Min: 0
+  Max: 10
+  Default: 0
+  Exists: 1
+--- !u!114 &-6277163787761808473
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/CAULDRON.assets.bank
+  m_EditorClassIdentifier: 
+  Path: C:/_Work/GameDesignLab/Project/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/CAULDRON.assets.bank
+  SubDir: 
+  lastModified: 637121470518139690
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 1672128
+  Exists: 0
+--- !u!114 &-6051217440484124611
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Coruja/Bicada
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Cauldron/Coruja/Bicada
+  guid: 1b6da0b46b0614439a9ad2570cfc8e98
+  Banks:
+  - {fileID: -8083367047426832625}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 37
+--- !u!114 &-6009717072880758027
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/CAULDRON.bank
+  m_EditorClassIdentifier: 
+  Path: D:/Unity Projects/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/CAULDRON.bank
+  SubDir: 
+  lastModified: 637121313336045380
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 21614
+  Exists: 1
+--- !u!114 &-5956561402136811118
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Tempo acabou
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Soccer/Tempo acabou
+  guid: ee7b6b63be7f834fb0422cfbbc345e0d
+  Banks:
+  - {fileID: 6810431761046764961}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 2160
+--- !u!114 &-5919810676084870728
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.strings.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/matia/OneDrive/\xC1rea de Trabalho/Unity/Educa/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.strings.bank"
+  SubDir: 
+  lastModified: 637121176806487204
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 3210
+  Exists: 1
+--- !u!114 &-5673266996113298377
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/GAME Cauldron/Objetos no caldeir\xE3o"
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: "event:/GAME Cauldron/Objetos no caldeir\xE3o"
+  guid: 7004bf3e470f2a42b364ae3f86d7d2ac
+  Banks:
+  - {fileID: 1439722800415916504}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 3897077621923381191}
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 1360
+--- !u!114 &-5599301038359824193
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/CAULDRON.assets.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/matia/OneDrive/\xC1rea de Trabalho/Unity/Educa/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/CAULDRON.assets.bank"
+  SubDir: 
+  lastModified: 637121176807145827
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 1672128
+  Exists: 1
+--- !u!114 &-5578890789477120884
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/GAME Cauldron/Pegando po\xE7\xE3o"
+  m_EditorClassIdentifier: 
+  Path: "event:/GAME Cauldron/Pegando po\xE7\xE3o"
+  guid: 3f82326428c99c4fbe0397ebc1b10164
+  Banks:
+  - {fileID: -8083367047426832625}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 493
+--- !u!114 &-5562624901240802682
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/APP/Initialize
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/APP/Initialize
+  guid: abef6eebac7b33419a0236fa03733a63
+  Banks:
+  - {fileID: 6154508612766572223}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 0
+--- !u!114 &-5526727511004387889
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Musica caldeir\xE3o/No Grafico"
+  m_EditorClassIdentifier: 
+  Name: No Grafico
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-5524673789473173661
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Texto/Parameter 1
+  m_EditorClassIdentifier: 
+  Name: Parameter 1
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-5502843338878844132
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.bank
+  m_EditorClassIdentifier: 
+  Path: C:/_Work/GameDesignLab/Project/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.bank
+  SubDir: 
+  lastModified: 637121470513478506
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 2962
+  Exists: 0
+--- !u!114 &-5501662268195993917
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/SOCCER.assets.bank
+  m_EditorClassIdentifier: 
+  Path: C:/_Work/GameDesignLab/Project/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/SOCCER.assets.bank
+  SubDir: 
+  lastModified: 637121470521548063
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 2513600
+  Exists: 0
+--- !u!114 &-5460733958958303535
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Objetos no caldeir\xE3o/Objetos"
+  m_EditorClassIdentifier: 
+  Name: Objetos
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-5260051384664380876
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/SOCCER.bank
+  m_EditorClassIdentifier: 
+  Path: C:/_Work/GameDesignLab/Project/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/SOCCER.bank
+  SubDir: 
+  lastModified: 637121470519197215
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 23538
+  Exists: 0
+--- !u!114 &-5118394238152320324
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.strings.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/henri/OneDrive/\xC1rea de Trabalho/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.strings.bank"
+  SubDir: 
+  lastModified: 637121839788885637
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 3210
+  Exists: 1
+--- !u!114 &-5065242020128602055
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Feedback/Correto
+  m_EditorClassIdentifier: 
+  Name: Correto
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-5056162431598576592
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Medalha
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Soccer/Medalha
+  guid: 24bebc3893d85a4b87f625dcf13e4d91
+  Banks:
+  - {fileID: 6810431761046764961}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 1693
+--- !u!114 &-5025914521558456652
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Asas
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Cauldron/Asas
+  guid: 784be3c72b72104fbce15032188c3ae4
+  Banks:
+  - {fileID: -8083367047426832625}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -4455521166818617688}
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 387
+--- !u!114 &-4979279906472908502
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Musica caldeir\xE3o/Ponto"
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorParamRef
+  Name: Ponto
+  Min: 0
+  Max: 10
+  Default: 0
+  Exists: 1
+--- !u!114 &-4919014905436494837
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Torcida
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Soccer/Torcida
+  guid: d70daf1b0ff77843894f46f48457d306
+  Banks:
+  - {fileID: -8624880612951525545}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -1524594095214201057}
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 2190
+--- !u!114 &-4697671566455712698
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Tempo acabando
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Soccer/Tempo acabando
+  guid: c5ac3421120707489c3be1f4acb2b19b
+  Banks:
+  - {fileID: 6810431761046764961}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 420
+--- !u!114 &-4667395630498365063
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/SOCCER.assets.bank
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorBankRef
+  Path: E:/Henrique/Matemagica/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/SOCCER.assets.bank
+  SubDir: Assets/_GameDesignLab/_App/Audio/FMOD/Desktop
+  lastModified: 637121839809194549
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 2513600
+  Exists: 1
+--- !u!114 &-4577398663492566042
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Objetos no caldeir\xE3o/Objetos"
+  m_EditorClassIdentifier: 
+  Name: Objetos
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-4516393139939787508
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Feedback/Feedback
+  m_EditorClassIdentifier: 
+  Name: Feedback
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-4485207000053224810
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Contador
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Cauldron/Contador
+  guid: 774a663837c1974297af805a2b62a65d
+  Banks:
+  - {fileID: -8083367047426832625}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 82
+--- !u!114 &-4455521166818617688
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Asas/Asas
+  m_EditorClassIdentifier: 
+  Name: Asas
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-4286278993237841373
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Bal\xF5es/Bal\xF5es"
+  m_EditorClassIdentifier: 
+  Name: "Bal\xF5es"
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-3770419207074483018
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Coruja
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Cauldron/Coruja
+  guid: abad99a04509cd4c977924ed12897bf2
+  Banks:
+  - {fileID: -8083367047426832625}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 2700
+--- !u!114 &-3770234972512171867
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Coruja
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Cauldron/Coruja
+  guid: abad99a04509cd4c977924ed12897bf2
+  Banks:
+  - {fileID: 1439722800415916504}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 2700
+--- !u!114 &-3607122747295452193
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.strings.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/henri/OneDrive/\xC1rea de Trabalho/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.strings.bank"
+  SubDir: 
+  lastModified: 637121839788885637
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 3210
+  Exists: 1
+--- !u!114 &-3511829066329747433
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Objetos no caldeir\xE3o/Objetos"
+  m_EditorClassIdentifier: 
+  Name: Objetos
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-3441588866160318260
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/GAME Cauldron/Explos\xE3o"
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: "event:/GAME Cauldron/Explos\xE3o"
+  guid: 43fabdae815b8f40a3fc1dbeda67ea13
+  Banks:
+  - {fileID: 1439722800415916504}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 1217
+--- !u!114 &-3322085439441741356
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/APP/Test Effects
+  m_EditorClassIdentifier: 
+  Path: event:/APP/Test Effects
+  guid: f26b6733d0bad34f994625c16ee2e724
+  Banks:
+  - {fileID: 3138491464673100111}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 0
+--- !u!114 &-3205038412595995809
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Texto/Parameter 1
+  m_EditorClassIdentifier: 
+  Name: Parameter 1
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-3098767197297643271
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Texto/Parameter 1
+  m_EditorClassIdentifier: 
+  Name: Parameter 1
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-3062480055552799039
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Chute de fogo
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Soccer/Chute de fogo
+  guid: b7c12834a019444c88bf0cd5159bab02
+  Banks:
+  - {fileID: 6810431761046764961}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 524
+--- !u!114 &-2986556112427942695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Musica caldeir\xE3o/Ponto"
+  m_EditorClassIdentifier: 
+  Name: Ponto
+  Min: 0
+  Max: 10
+  Default: 0
+  Exists: 1
+--- !u!114 &-2947491983568861613
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Foguete
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Soccer/Foguete
+  guid: 297d45a0e6ef994683ae12fa32aa12a0
+  Banks:
+  - {fileID: -8624880612951525545}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 647
+--- !u!114 &-2730551690090170533
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Musica caldeir\xE3o/No Grafico"
+  m_EditorClassIdentifier: 
+  Name: No Grafico
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-2332621581179429839
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Initialize
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Cauldron/Initialize
+  guid: bfddb985dfcae646b7ae506b1378fe4b
+  Banks:
+  - {fileID: 1439722800415916504}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 0
+--- !u!114 &-2160487193136075827
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/CAULDRON.assets.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/henri/OneDrive/\xC1rea de Trabalho/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/CAULDRON.assets.bank"
+  SubDir: 
+  lastModified: 637121839807628726
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 1672128
+  Exists: 1
+--- !u!114 &-1934196674593688654
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Medalha
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Soccer/Medalha
+  guid: 24bebc3893d85a4b87f625dcf13e4d91
+  Banks:
+  - {fileID: -8624880612951525545}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 1693
+--- !u!114 &-1832311753618232387
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Asas/Asas
+  m_EditorClassIdentifier: 
+  Name: Asas
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-1829309854755321315
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Asas/Asas
+  m_EditorClassIdentifier: 
+  Name: Asas
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-1793406214474351731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/SOCCER.assets.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/henri/OneDrive/\xC1rea de Trabalho/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/SOCCER.assets.bank"
+  SubDir: 
+  lastModified: 637121839809194549
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 2513600
+  Exists: 1
+--- !u!114 &-1748723794790072537
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Musica caldeir\xE3o/No Grafico"
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorParamRef
+  Name: No Grafico
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-1710385561406053080
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.assets.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/matia/OneDrive/\xC1rea de Trabalho/Unity/Educa/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.assets.bank"
+  SubDir: 
+  lastModified: 637089833711195539
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 470
+  Exists: 1
+--- !u!114 &-1524594095214201057
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Torcida/Torcida
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorParamRef
+  Name: Torcida
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-1520954371409581487
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Fogueira
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Cauldron/Fogueira
+  guid: f9f8df27e2967b4f94c2f258e3a05437
+  Banks:
+  - {fileID: -8083367047426832625}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 28648
+--- !u!114 &-1513608255021233494
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Feedback/Feedback
+  m_EditorClassIdentifier: 
+  Name: Feedback
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-1453602780400390454
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Objetos no caldeir\xE3o/Objetos"
+  m_EditorClassIdentifier: 
+  Name: Objetos
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 0
+--- !u!114 &-1346573808087787153
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Vela apagando
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Cauldron/Vela apagando
+  guid: cdd5c167daa0ec4281977d24c75772ee
+  Banks:
+  - {fileID: 1439722800415916504}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 327
+--- !u!114 &-1212757631069657324
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/SOCCER.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/matia/OneDrive/\xC1rea de Trabalho/Unity/Educa/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/SOCCER.bank"
+  SubDir: 
+  lastModified: 637121561205331451
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 23538
+  Exists: 1
+--- !u!114 &-1102743991996558432
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.strings.bank
+  m_EditorClassIdentifier: 
+  Path: D:/Unity Projects/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.strings.bank
+  SubDir: 
+  lastModified: 637121313335367498
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 3210
+  Exists: 1
+--- !u!114 &-1018947533915450852
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Musica caldeir\xE3o/Ponto"
+  m_EditorClassIdentifier: 
+  Name: Ponto
+  Min: 0
+  Max: 10
+  Default: 0
+  Exists: 1
+--- !u!114 &-833054619961457878
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Asas/Asas
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorParamRef
+  Name: Asas
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-636764736056671554
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Musica Futebol/No Grafico
+  m_EditorClassIdentifier: 
+  Name: No Grafico
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-408242599414958756
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Musica caldeir\xE3o/No Grafico"
+  m_EditorClassIdentifier: 
+  Name: No Grafico
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-395362586836984351
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.strings.bank
+  m_EditorClassIdentifier: 
+  Path: D:/Unity Projects/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.strings.bank
+  SubDir: 
+  lastModified: 637121313335367498
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 3210
+  Exists: 1
+--- !u!114 &-355619151210852667
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Boss/Boss risada
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Soccer/Boss/Boss risada
+  guid: 5c1447901671c64f99604cf150d7878b
+  Banks:
+  - {fileID: 6810431761046764961}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 483
+--- !u!114 &-185750935157535197
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Feedback/Feedback
+  m_EditorClassIdentifier: 
+  Name: Feedback
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &-51518174323404765
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.bank
+  m_EditorClassIdentifier: 
+  Path: D:/Unity Projects/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.bank
+  SubDir: 
+  lastModified: 637090845989956945
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 2962
+  Exists: 1
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d32cf7c32a3ed8347bac48ef5ed56d82, type: 3}
+  m_Name: FMODStudioCache
+  m_EditorClassIdentifier: 
+  EditorBanks:
+  - {fileID: 3121764894188794312}
+  - {fileID: 4466783899454663213}
+  - {fileID: 6154508612766572223}
+  - {fileID: -8491156531166982668}
+  - {fileID: 1439722800415916504}
+  - {fileID: -4667395630498365063}
+  - {fileID: -8624880612951525545}
+  EditorEvents:
+  - {fileID: 2753740647931044094}
+  - {fileID: -5562624901240802682}
+  - {fileID: 1082984531438139240}
+  - {fileID: 223057815579124270}
+  - {fileID: -8321159506160699185}
+  - {fileID: -3441588866160318260}
+  - {fileID: 9097869479463248150}
+  - {fileID: 3342383955215883031}
+  - {fileID: 7427352069187475654}
+  - {fileID: -6691415319744023550}
+  - {fileID: 2932115962663252460}
+  - {fileID: -5673266996113298377}
+  - {fileID: 3317513102616007422}
+  - {fileID: 1238628099259331798}
+  - {fileID: -3770234972512171867}
+  - {fileID: 738020432601262961}
+  - {fileID: -2332621581179429839}
+  - {fileID: -1346573808087787153}
+  - {fileID: 6252448144029026044}
+  - {fileID: 8132808370555702031}
+  - {fileID: -8362181158703486076}
+  - {fileID: -7612609928032937683}
+  - {fileID: 6748748419476774403}
+  - {fileID: -1934196674593688654}
+  - {fileID: 7215007392309889521}
+  - {fileID: -2947491983568861613}
+  - {fileID: 3691519550468922095}
+  - {fileID: -8993814693259666478}
+  - {fileID: -8191082361266785998}
+  - {fileID: 5589298034653064266}
+  - {fileID: -6427350946612504397}
+  - {fileID: 2619657297024783151}
+  - {fileID: -9048987415704999131}
+  - {fileID: -7434968535062113155}
+  - {fileID: 8747853249298097241}
+  - {fileID: 4696480196082309706}
+  - {fileID: 4757024998154392137}
+  - {fileID: -4919014905436494837}
+  - {fileID: -7602471611287630046}
+  EditorParameters: []
+  MasterBanks:
+  - {fileID: 6154508612766572223}
+  StringsBanks:
+  - {fileID: 3121764894188794312}
+  stringsBankWriteTime: 637121839788885637
+  cacheVersion: 3
+--- !u!114 &11365101171546065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Feedback
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Cauldron/Feedback
+  guid: 4c8f4406c39ed149ae31d0ccb08a8c57
+  Banks:
+  - {fileID: -8083367047426832625}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -5065242020128602055}
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 1953
+--- !u!114 &223057815579124270
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Coruja/Bicada
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Cauldron/Coruja/Bicada
+  guid: 1b6da0b46b0614439a9ad2570cfc8e98
+  Banks:
+  - {fileID: 1439722800415916504}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 37
+--- !u!114 &247374448070305502
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/matia/OneDrive/\xC1rea de Trabalho/Unity/Educa/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.bank"
+  SubDir: 
+  lastModified: 637090664839332581
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 2962
+  Exists: 1
+--- !u!114 &255616584911921006
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/CAULDRON.bank
+  m_EditorClassIdentifier: 
+  Path: C:/_Work/GameDesignLab/Project/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/CAULDRON.bank
+  SubDir: 
+  lastModified: 637121470515193888
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 21614
+  Exists: 0
+--- !u!114 &272149905241091276
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Musica Futebol
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Soccer/Musica Futebol
+  guid: 3ed06fbf9ee007449d5deebfadefc0b8
+  Banks:
+  - {fileID: 6810431761046764961}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: -636764736056671554}
+  - {fileID: 2375987268881122986}
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 198747
+--- !u!114 &357330947539256510
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Torcida/Torcida
+  m_EditorClassIdentifier: 
+  Name: Torcida
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &463387153673278820
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Musica Futebol/No Grafico
+  m_EditorClassIdentifier: 
+  Name: No Grafico
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &577089914393937982
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Musica Futebol/No Grafico
+  m_EditorClassIdentifier: 
+  Name: No Grafico
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &703931242877987267
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Coruja/Desenrolando
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Cauldron/Coruja/Desenrolando
+  guid: 665cc390d509a344853d3ddff3df276b
+  Banks:
+  - {fileID: -8083367047426832625}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 941
+--- !u!114 &738020432601262961
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Coruja aparecendo level
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Cauldron/Coruja aparecendo level
+  guid: b003f585076da341bbca4f8bac0604f7
+  Banks:
+  - {fileID: 1439722800415916504}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 121
+--- !u!114 &853918289841505217
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Feedback/Feedback
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorParamRef
+  Name: Feedback
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &1082984531438139240
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/APP/Test Effects
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/APP/Test Effects
+  guid: f26b6733d0bad34f994625c16ee2e724
+  Banks:
+  - {fileID: 6154508612766572223}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 0
+--- !u!114 &1238628099259331798
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Asas
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Cauldron/Asas
+  guid: 784be3c72b72104fbce15032188c3ae4
+  Banks:
+  - {fileID: 1439722800415916504}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -833054619961457878}
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 387
+--- !u!114 &1284933572297407137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/CAULDRON.assets.bank
+  m_EditorClassIdentifier: 
+  Path: D:/Unity Projects/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/CAULDRON.assets.bank
+  SubDir: 
+  lastModified: 637121313338543594
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 1672128
+  Exists: 1
+--- !u!114 &1439722800415916504
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/CAULDRON.bank
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorBankRef
+  Path: E:/Henrique/Matemagica/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/CAULDRON.bank
+  SubDir: Assets/_GameDesignLab/_App/Audio/FMOD/Desktop
+  lastModified: 637121839791095356
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 21614
+  Exists: 1
+--- !u!114 &1720441430264096653
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Foguete
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Soccer/Foguete
+  guid: 297d45a0e6ef994683ae12fa32aa12a0
+  Banks:
+  - {fileID: 6810431761046764961}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 647
+--- !u!114 &1797373600054245219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/SOCCER.bank
+  m_EditorClassIdentifier: 
+  Path: D:/Unity Projects/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/SOCCER.bank
+  SubDir: 
+  lastModified: 637121744787054285
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 23538
+  Exists: 1
+--- !u!114 &1854233029172606105
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Musica caldeir\xE3o/Ponto"
+  m_EditorClassIdentifier: 
+  Name: Ponto
+  Min: 0
+  Max: 10
+  Default: 0
+  Exists: 0
+--- !u!114 &2375987268881122986
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Musica Futebol/Ponto
+  m_EditorClassIdentifier: 
+  Name: Ponto
+  Min: 0
+  Max: 10
+  Default: 0
+  Exists: 1
+--- !u!114 &2463257177393313641
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Asas/Asas
+  m_EditorClassIdentifier: 
+  Name: Asas
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 0
+--- !u!114 &2619657297024783151
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Boss/Boss risada
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Soccer/Boss/Boss risada
+  guid: 5c1447901671c64f99604cf150d7878b
+  Banks:
+  - {fileID: -8624880612951525545}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 483
+--- !u!114 &2705156361037267273
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Feedback/Correto
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorParamRef
+  Name: Correto
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &2753740647931044094
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/APP/Quit
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/APP/Quit
+  guid: 0dc3330fcc9ef444b3b847d88cb6eecc
+  Banks:
+  - {fileID: 6154508612766572223}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 0
+--- !u!114 &2817386450891141940
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Feedback/Feedback
+  m_EditorClassIdentifier: 
+  Name: Feedback
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 0
+--- !u!114 &2932115962663252460
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Coruja/Desenrolando
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Cauldron/Coruja/Desenrolando
+  guid: 665cc390d509a344853d3ddff3df276b
+  Banks:
+  - {fileID: 1439722800415916504}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 941
+--- !u!114 &3019203429880513453
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Musica caldeir\xE3o/Ponto"
+  m_EditorClassIdentifier: 
+  Name: Ponto
+  Min: 0
+  Max: 10
+  Default: 0
+  Exists: 1
+--- !u!114 &3038190520924865687
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Feedback/Correto
+  m_EditorClassIdentifier: 
+  Name: Correto
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &3121764894188794312
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.strings.bank
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorBankRef
+  Path: E:/Henrique/Matemagica/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.strings.bank
+  SubDir: Assets/_GameDesignLab/_App/Audio/FMOD/Desktop
+  lastModified: 637121839788885637
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 3210
+  Exists: 1
+--- !u!114 &3138491464673100111
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/henri/OneDrive/\xC1rea de Trabalho/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.bank"
+  SubDir: 
+  lastModified: 637116700497421268
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 2962
+  Exists: 1
+--- !u!114 &3317513102616007422
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Contador
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Cauldron/Contador
+  guid: 774a663837c1974297af805a2b62a65d
+  Banks:
+  - {fileID: 1439722800415916504}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 82
+--- !u!114 &3342383955215883031
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Feedback
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Cauldron/Feedback
+  guid: 4c8f4406c39ed149ae31d0ccb08a8c57
+  Banks:
+  - {fileID: 1439722800415916504}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 2705156361037267273}
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 1953
+--- !u!114 &3513025935432189373
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Musica caldeir\xE3o/No Grafico"
+  m_EditorClassIdentifier: 
+  Name: No Grafico
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &3534157942830379602
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Musica Futebol/Ponto
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorParamRef
+  Name: Ponto
+  Min: 0
+  Max: 10
+  Default: 0
+  Exists: 1
+--- !u!114 &3593052406915560004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Coruja aparecendo level
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Cauldron/Coruja aparecendo level
+  guid: b003f585076da341bbca4f8bac0604f7
+  Banks:
+  - {fileID: -8083367047426832625}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 121
+--- !u!114 &3661345259674333852
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Torcida/Torcida
+  m_EditorClassIdentifier: 
+  Name: Torcida
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &3691519550468922095
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Texto
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Soccer/Texto
+  guid: 2f3b6f8cdae63c4a916ddbb127469057
+  Banks:
+  - {fileID: -8624880612951525545}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 6962611009178027878}
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 850
+--- !u!114 &3897077621923381191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Objetos no caldeir\xE3o/Objetos"
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorParamRef
+  Name: Objetos
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &3906939281255069005
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Musica Futebol/Ponto
+  m_EditorClassIdentifier: 
+  Name: Ponto
+  Min: 0
+  Max: 10
+  Default: 0
+  Exists: 0
+--- !u!114 &3918972873500898546
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Bal\xF5es/Bal\xF5es"
+  m_EditorClassIdentifier: 
+  Name: "Bal\xF5es"
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &4122190961349848096
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.assets.bank
+  m_EditorClassIdentifier: 
+  Path: D:/Unity Projects/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.assets.bank
+  SubDir: 
+  lastModified: 637090845989089196
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 470
+  Exists: 1
+--- !u!114 &4347664460526906644
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/CAULDRON.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/matia/OneDrive/\xC1rea de Trabalho/Unity/Educa/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/CAULDRON.bank"
+  SubDir: 
+  lastModified: 637121176804093765
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 21614
+  Exists: 1
+--- !u!114 &4402501467679765153
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/GAME Cauldron/Bot\xF5es"
+  m_EditorClassIdentifier: 
+  Path: "event:/GAME Cauldron/Bot\xF5es"
+  guid: 4617591e4b7a5d4ab0527ae3c4a710a9
+  Banks:
+  - {fileID: -8083367047426832625}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 299
+--- !u!114 &4466783899454663213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.assets.bank
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorBankRef
+  Path: E:/Henrique/Matemagica/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.assets.bank
+  SubDir: Assets/_GameDesignLab/_App/Audio/FMOD/Desktop
+  lastModified: 637116700497221239
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 470
+  Exists: 1
+--- !u!114 &4505824387830097243
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Feedback/Correto
+  m_EditorClassIdentifier: 
+  Name: Correto
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &4529152647104926328
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/SOCCER.assets.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/matia/OneDrive/\xC1rea de Trabalho/Unity/Educa/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/SOCCER.assets.bank"
+  SubDir: 
+  lastModified: 637121176812823310
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 2513600
+  Exists: 1
+--- !u!114 &4696480196082309706
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Feedback
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Soccer/Feedback
+  guid: bdba2036c875b84abfd479cd7a7c96ad
+  Banks:
+  - {fileID: -8624880612951525545}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 853918289841505217}
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 500
+--- !u!114 &4715236079709096886
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/SOCCER.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/henri/OneDrive/\xC1rea de Trabalho/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/SOCCER.bank"
+  SubDir: 
+  lastModified: 637121839792617071
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 23538
+  Exists: 1
+--- !u!114 &4724410556499640044
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Torcida
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Soccer/Torcida
+  guid: d70daf1b0ff77843894f46f48457d306
+  Banks:
+  - {fileID: 6810431761046764961}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 357330947539256510}
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 2190
+--- !u!114 &4757024998154392137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Tempo acabando
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Soccer/Tempo acabando
+  guid: c5ac3421120707489c3be1f4acb2b19b
+  Banks:
+  - {fileID: -8624880612951525545}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 420
+--- !u!114 &4772366818588838023
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Coruja/Trazendo
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Cauldron/Coruja/Trazendo
+  guid: 5c041926f9cefd42a822b15a9af25d34
+  Banks:
+  - {fileID: -8083367047426832625}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 242
+--- !u!114 &4881080133173679060
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Torcida/Torcida
+  m_EditorClassIdentifier: 
+  Name: Torcida
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 0
+--- !u!114 &4934758539668759399
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/GAME Soccer/Boss/Boss prepara\xE7\xE3o"
+  m_EditorClassIdentifier: 
+  Path: "event:/GAME Soccer/Boss/Boss prepara\xE7\xE3o"
+  guid: 18fb92d7bde2904dbc7229138015c16f
+  Banks:
+  - {fileID: 6810431761046764961}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 460
+--- !u!114 &4935422582672817487
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Asas/Asas
+  m_EditorClassIdentifier: 
+  Name: Asas
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &5065664285836366009
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.assets.bank
+  m_EditorClassIdentifier: 
+  Path: D:/Unity Projects/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.assets.bank
+  SubDir: 
+  lastModified: 637090845989089196
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 470
+  Exists: 1
+--- !u!114 &5109769959481505549
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Torcida/Torcida
+  m_EditorClassIdentifier: 
+  Name: Torcida
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &5302108052417445062
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Vela apagando
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Cauldron/Vela apagando
+  guid: cdd5c167daa0ec4281977d24c75772ee
+  Banks:
+  - {fileID: -8083367047426832625}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 327
+--- !u!114 &5474176353807406531
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/SOCCER.assets.bank
+  m_EditorClassIdentifier: 
+  Path: D:/Unity Projects/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/SOCCER.assets.bank
+  SubDir: 
+  lastModified: 637121313340539191
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 2513600
+  Exists: 1
+--- !u!114 &5531009126472672457
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Initialize
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Cauldron/Initialize
+  guid: bfddb985dfcae646b7ae506b1378fe4b
+  Banks:
+  - {fileID: -8083367047426832625}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 0
+--- !u!114 &5589298034653064266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Chute
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Soccer/Chute
+  guid: 45762b66ca9e1241886316c0ae146b5a
+  Banks:
+  - {fileID: -8624880612951525545}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 80
+--- !u!114 &5725272911113408062
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Musica Futebol/Ponto
+  m_EditorClassIdentifier: 
+  Name: Ponto
+  Min: 0
+  Max: 10
+  Default: 0
+  Exists: 1
+--- !u!114 &5727901550283643854
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Musica caldeir\xE3o/No Grafico"
+  m_EditorClassIdentifier: 
+  Name: No Grafico
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 0
+--- !u!114 &5761712303391611029
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Feedback/Correto
+  m_EditorClassIdentifier: 
+  Name: Correto
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &5805913890334092063
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/SOCCER.assets.bank
+  m_EditorClassIdentifier: 
+  Path: D:/Unity Projects/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/SOCCER.assets.bank
+  SubDir: 
+  lastModified: 637121313340539191
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 2513600
+  Exists: 1
+--- !u!114 &5861919162695091612
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.assets.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/henri/OneDrive/\xC1rea de Trabalho/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.assets.bank"
+  SubDir: 
+  lastModified: 637116700497221239
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 470
+  Exists: 1
+--- !u!114 &6026106717479424589
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Torcida/Torcida
+  m_EditorClassIdentifier: 
+  Name: Torcida
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &6154508612766572223
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.bank
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorBankRef
+  Path: E:/Henrique/Matemagica/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.bank
+  SubDir: Assets/_GameDesignLab/_App/Audio/FMOD/Desktop
+  lastModified: 637116700497421268
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 2962
+  Exists: 1
+--- !u!114 &6252448144029026044
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/GAME Cauldron/Bal\xF5es"
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: "event:/GAME Cauldron/Bal\xF5es"
+  guid: f7a99fc67fa74a47bca2b36901822aee
+  Banks:
+  - {fileID: 1439722800415916504}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 6570336716805511489}
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 460
+--- !u!114 &6313204177059857078
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.assets.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/henri/OneDrive/\xC1rea de Trabalho/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.assets.bank"
+  SubDir: 
+  lastModified: 637116700497221239
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 470
+  Exists: 1
+--- !u!114 &6485216991492787305
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Musica Futebol/No Grafico
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorParamRef
+  Name: No Grafico
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &6570336716805511489
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Bal\xF5es/Bal\xF5es"
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorParamRef
+  Name: "Bal\xF5es"
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &6748748419476774403
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/GAME Soccer/Boss/Boss prepara\xE7\xE3o"
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: "event:/GAME Soccer/Boss/Boss prepara\xE7\xE3o"
+  guid: 18fb92d7bde2904dbc7229138015c16f
+  Banks:
+  - {fileID: -8624880612951525545}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 460
+--- !u!114 &6810431761046764961
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/SOCCER.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/henri/OneDrive/\xC1rea de Trabalho/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/SOCCER.bank"
+  SubDir: 
+  lastModified: 637121839792617071
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 23538
+  Exists: 1
+--- !u!114 &6831300682309414966
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Texto
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Soccer/Texto
+  guid: 2f3b6f8cdae63c4a916ddbb127469057
+  Banks:
+  - {fileID: 6810431761046764961}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -5524673789473173661}
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 850
+--- !u!114 &6871083942612453157
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/SOCCER.bank
+  m_EditorClassIdentifier: 
+  Path: D:/Unity Projects/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/SOCCER.bank
+  SubDir: 
+  lastModified: 637121744787054285
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 23538
+  Exists: 1
+--- !u!114 &6872855130526497977
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Texto/Parameter 1
+  m_EditorClassIdentifier: 
+  Name: Parameter 1
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &6962611009178027878
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Texto/Parameter 1
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorParamRef
+  Name: Parameter 1
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &7041978726494323117
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/GAME Cauldron/Objetos no caldeir\xE3o"
+  m_EditorClassIdentifier: 
+  Path: "event:/GAME Cauldron/Objetos no caldeir\xE3o"
+  guid: 7004bf3e470f2a42b364ae3f86d7d2ac
+  Banks:
+  - {fileID: -8083367047426832625}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -4577398663492566042}
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 1360
+--- !u!114 &7192346320814343508
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/APP/Initialize
+  m_EditorClassIdentifier: 
+  Path: event:/APP/Initialize
+  guid: abef6eebac7b33419a0236fa03733a63
+  Banks:
+  - {fileID: 3138491464673100111}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 0
+--- !u!114 &7215007392309889521
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Initialize
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Soccer/Initialize
+  guid: 27579013629710459b3628b17750cf25
+  Banks:
+  - {fileID: -8624880612951525545}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 0
+--- !u!114 &7253958790998962107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Chute
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Soccer/Chute
+  guid: 45762b66ca9e1241886316c0ae146b5a
+  Banks:
+  - {fileID: 6810431761046764961}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 80
+--- !u!114 &7256757732586504761
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Answer
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Soccer/Answer
+  guid: 5dce6c35d576d5419d88a932ab550154
+  Banks:
+  - {fileID: 6810431761046764961}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 0
+--- !u!114 &7262280463757588229
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/CAULDRON.assets.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/henri/OneDrive/\xC1rea de Trabalho/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/CAULDRON.assets.bank"
+  SubDir: 
+  lastModified: 637121839807628726
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 1672128
+  Exists: 1
+--- !u!114 &7386915865589611447
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.assets.bank
+  m_EditorClassIdentifier: 
+  Path: C:/_Work/GameDesignLab/Project/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.assets.bank
+  SubDir: 
+  lastModified: 637121470513528281
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 470
+  Exists: 0
+--- !u!114 &7427352069187475654
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/GAME Cauldron/Musica caldeir\xE3o"
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: "event:/GAME Cauldron/Musica caldeir\xE3o"
+  guid: 4e89862bdb540e45a43db2d9170e1835
+  Banks:
+  - {fileID: 1439722800415916504}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 0
+  Parameters:
+  - {fileID: -4979279906472908502}
+  - {fileID: -1748723794790072537}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 116596
+--- !u!114 &7455124093141110463
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Texto/Parameter 1
+  m_EditorClassIdentifier: 
+  Name: Parameter 1
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 0
+--- !u!114 &7523119624203063530
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.bank
+  m_EditorClassIdentifier: 
+  Path: "C:/Users/henri/OneDrive/\xC1rea de Trabalho/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.bank"
+  SubDir: 
+  lastModified: 637116700497421268
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 2962
+  Exists: 1
+--- !u!114 &7575604034361014115
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Initialize
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Soccer/Initialize
+  guid: 27579013629710459b3628b17750cf25
+  Banks:
+  - {fileID: 6810431761046764961}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 0
+--- !u!114 &7583382526821224732
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Texto/Parameter 1
+  m_EditorClassIdentifier: 
+  Name: Parameter 1
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &7585311042278165487
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Musica Futebol/No Grafico
+  m_EditorClassIdentifier: 
+  Name: No Grafico
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &7838302136966655805
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Bal\xF5es/Bal\xF5es"
+  m_EditorClassIdentifier: 
+  Name: "Bal\xF5es"
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 0
+--- !u!114 &8132808370555702031
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Cauldron/Fogueira
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Cauldron/Fogueira
+  guid: f9f8df27e2967b4f94c2f258e3a05437
+  Banks:
+  - {fileID: 1439722800415916504}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 28648
+--- !u!114 &8205015542388506545
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Bal\xF5es/Bal\xF5es"
+  m_EditorClassIdentifier: 
+  Name: "Bal\xF5es"
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &8359185524494527732
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/APP/Quit
+  m_EditorClassIdentifier: 
+  Path: event:/APP/Quit
+  guid: 0dc3330fcc9ef444b3b847d88cb6eecc
+  Banks:
+  - {fileID: 3138491464673100111}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 0
+--- !u!114 &8450553642602351613
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Click
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Soccer/Click
+  guid: 0a3b972cec99bb428545dc6a5977b568
+  Banks:
+  - {fileID: 6810431761046764961}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 299
+--- !u!114 &8586831557558079268
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Feedback/Feedback
+  m_EditorClassIdentifier: 
+  Name: Feedback
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &8747853249298097241
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Chute de fogo
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: event:/GAME Soccer/Chute de fogo
+  guid: b7c12834a019444c88bf0cd5159bab02
+  Banks:
+  - {fileID: -8624880612951525545}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 524
+--- !u!114 &8770786380143344140
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Bal\xF5es/Bal\xF5es"
+  m_EditorClassIdentifier: 
+  Name: "Bal\xF5es"
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &8943383354592069445
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: "parameter:/Objetos no caldeir\xE3o/Objetos"
+  m_EditorClassIdentifier: 
+  Name: Objetos
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 1
+--- !u!114 &8980359750826506535
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Musica Futebol/No Grafico
+  m_EditorClassIdentifier: 
+  Name: No Grafico
+  Min: 0
+  Max: 1
+  Default: 0
+  Exists: 0
+--- !u!114 &9026776587217876182
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/CAULDRON.bank
+  m_EditorClassIdentifier: 
+  Path: D:/Unity Projects/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/CAULDRON.bank
+  SubDir: 
+  lastModified: 637121313336045380
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 21614
+  Exists: 1
+--- !u!114 &9097869479463248150
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/GAME Cauldron/Bot\xF5es"
+  m_EditorClassIdentifier: Assembly-CSharp-Editor-firstpass::FMODUnity.EditorEventRef
+  Path: "event:/GAME Cauldron/Bot\xF5es"
+  guid: 4617591e4b7a5d4ab0527ae3c4a710a9
+  Banks:
+  - {fileID: 1439722800415916504}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 299
+--- !u!114 &9113336498607256970
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.strings.bank
+  m_EditorClassIdentifier: 
+  Path: C:/_Work/GameDesignLab/Project/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.strings.bank
+  SubDir: 
+  lastModified: 637121470513558202
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 3210
+  Exists: 0
+--- !u!114 &9127782474731228412
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME Soccer/Boss/Boss triste
+  m_EditorClassIdentifier: 
+  Path: event:/GAME Soccer/Boss/Boss triste
+  guid: 5759123879301940a79cdd3a945a7302
+  Banks:
+  - {fileID: 6810431761046764961}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 580
+--- !u!114 &9128649725543618815
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/GAME Cauldron/Musica caldeir\xE3o"
+  m_EditorClassIdentifier: 
+  Path: "event:/GAME Cauldron/Musica caldeir\xE3o"
+  guid: 4e89862bdb540e45a43db2d9170e1835
+  Banks:
+  - {fileID: -8083367047426832625}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 0
+  Parameters:
+  - {fileID: -1018947533915450852}
+  - {fileID: -5526727511004387889}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 116596
+--- !u!114 &9185514573634816379
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/APP.bank
+  m_EditorClassIdentifier: 
+  Path: D:/Unity Projects/Games e Pedagogia/Assets/_GameDesignLab/_App/Audio/FMOD/Desktop/APP.bank
+  SubDir: 
+  lastModified: 637090845989956945
+  LoadResult: 0
+  FileSizes:
+  - Name: 
+    Value: 2962
+  Exists: 1
